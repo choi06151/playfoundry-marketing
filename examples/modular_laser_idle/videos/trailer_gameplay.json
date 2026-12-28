@@ -1,0 +1,91 @@
+{
+ "timeline_id": "laser_gameplay_trailer",
+ "objective": "show the real loop: automatic fire, upgrades, boss, part drop",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "disclaimer_id": "disclaimer",
+ "shots": [
+  {
+   "type": "clip",
+   "duration": 3,
+   "clip_query": {
+    "tags_any": [
+     "colorful",
+     "bright"
+    ],
+    "phase": "late"
+   },
+   "purpose": "visual_hook",
+   "fade_in": true,
+   "caption_id": "hook_build"
+  },
+  {
+   "type": "clip",
+   "duration": 5,
+   "clip_query": {
+    "phase": "early",
+    "events_any": [
+     "buy_power",
+     "buy_drone",
+     "mount_part"
+    ],
+    "order": "earliest"
+   },
+   "purpose": "core_mechanic",
+   "caption_id": "shot_core"
+  },
+  {
+   "type": "clip",
+   "duration": 5,
+   "clip_query": {
+    "events_any": [
+     "buy_rate",
+     "buy_crit",
+     "buy_core"
+    ],
+    "phase": "mid"
+   },
+   "purpose": "upgrades",
+   "caption_id": "shot_upgrade"
+  },
+  {
+   "type": "clip",
+   "duration": 5,
+   "clip_query": {
+    "min_score": 45
+   },
+   "purpose": "boss",
+   "caption_id": "shot_boss"
+  },
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "phase": "late",
+    "events_any": [
+     "buy_power",
+     "buy_drone"
+    ]
+   },
+   "purpose": "progression",
+   "caption_id": "shot_idle"
+  },
+  {
+   "type": "card",
+   "duration": 4,
+   "purpose": "brand_and_call_to_action",
+   "tagline_id": "end_card",
+   "fade_in": true,
+   "fade_out": true
+  }
+ ],
+ "caption_box": [
+  0.02,
+  0.875,
+  0.66,
+  0.935
+ ]
+}

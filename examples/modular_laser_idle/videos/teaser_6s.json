@@ -1,0 +1,34 @@
+{
+ "timeline_id": "teaser_6s",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "disclaimer_id": "disclaimer",
+ "shots": [
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "tags_any": [
+     "colorful",
+     "bright"
+    ]
+   },
+   "purpose": "hook",
+   "caption_id": "tagline"
+  },
+  {
+   "type": "card",
+   "duration": 2,
+   "tagline_id": "end_card"
+  }
+ ],
+ "caption_box": [
+  0.02,
+  0.875,
+  0.66,
+  0.935
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "timeline_id": "short_boss",
+ "objective": "message test: the boss clock",
+ "platform": "youtube_shorts",
+ "resolution": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "disclaimer_id": "disclaimer",
+ "shots": [
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "min_score": 45
+   },
+   "purpose": "hook",
+   "caption_id": "hook_boss",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "min_score": 45
+   },
+   "purpose": "boss",
+   "caption_id": "shot_boss",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "duration": 3,
+   "clip_query": {
+    "phase": "late"
+   },
+   "purpose": "reward",
+   "caption_id": "shot_drop",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "duration": 2,
+   "tagline_id": "end_card",
+   "fade_in": true
+  }
+ ]
+}

@@ -1,0 +1,1993 @@
+{
+ "cases": [
+  {
+   "name": "strategy from a specification",
+   "capability_id": "marketing.create_strategy",
+   "input": {
+    "spec": {
+     "project_id": "modular_laser_idle",
+     "game_title": "Incremental Laser",
+     "title_status": "working",
+     "developer": "unknown",
+     "genre": [
+      "incremental",
+      "idle",
+      "weapon_parts"
+     ],
+     "platforms": [
+      "android",
+      "ios"
+     ],
+     "available_builds": [],
+     "build_stage": "prototype",
+     "target_markets": [
+      "US",
+      "CN",
+      "KR"
+     ],
+     "languages_in_game": [
+      "en"
+     ],
+     "price_model": null,
+     "release_date": null,
+     "features": [
+      {
+       "id": "auto_fire",
+       "feature": "The laser fires pulses at the current enemy automatically",
+       "player_value": "Your laser keeps fighting without input",
+       "status": "verified",
+       "evidence": "Projects/kit_incremental/Assets/Game/Scripts/IncrementalSession.cs (Tick, Pulse); capture laser_progression_001"
+      },
+      {
+       "id": "tap_income",
+       "feature": "Tapping the screen earns money",
+       "player_value": "Tap to speed up your first upgrades",
+       "status": "verified",
+       "evidence": "IncrementalHud.cs (Tap button); capture laser_progression_001"
+      },
+      {
+       "id": "upgrades",
+       "feature": "6 upgrade tracks: Laser Power, Pulse Rate, Focus Lens, Core Overdrive, Salvage Drone, Tap Value",
+       "player_value": "Choose what grows next: damage, fire rate, critical hits or income",
+       "status": "verified",
+       "evidence": "Assets/Game/Data/growth.json; capture laser_progression_001"
+      },
+      {
+       "id": "drone_income",
+       "feature": "Salvage Drone adds income over time",
+       "player_value": "Money keeps coming in while you decide",
+       "status": "verified",
+       "evidence": "growth.json (drone); HUD shows +N/s in the capture"
+      },
+      {
+       "id": "parts",
+       "feature": "Laser parts: a core with sockets for lenses and a coil; Basic Core, Heavy Core, Red Lens, Split Lens, Fast Coil",
+       "player_value": "Mount parts to change how your laser behaves",
+       "status": "verified",
+       "evidence": "Assets/Game/Data/parts.json; IncrementalSession.cs (Loadout)"
+      },
+      {
+       "id": "synergy",
+       "feature": "Mounting 2 fire parts activates the Inferno synergy, which multiplies damage",
+       "player_value": "Some part pairs are stronger together",
+       "status": "verified",
+       "evidence": "parts.json (synergies)"
+      },
+      {
+       "id": "wider_beam",
+       "feature": "Split Lens adds a beam, drawn as a wider laser",
+       "player_value": "See your laser get thicker",
+       "status": "verified",
+       "evidence": "IncrementalView.cs (beam.widthMultiplier)"
+      },
+      {
+       "id": "boss",
+       "feature": "Every 10th stage is a boss with a 30 second limit",
+       "player_value": "Beat the boss before time runs out",
+       "status": "verified",
+       "evidence": "growth.json (stages.boss_every, boss_time_limit_s)"
+      },
+      {
+       "id": "boss_drops",
+       "feature": "Bosses can drop laser parts",
+       "player_value": "A boss win can give you a new part",
+       "status": "verified",
+       "evidence": "IncrementalSession.cs (LootTable); parts.json (boss_drops)"
+      },
+      {
+       "id": "crit",
+       "feature": "Critical hits, raised by the Focus Lens upgrade",
+       "player_value": "Lucky pulses hit harder",
+       "status": "verified",
+       "evidence": "growth.json (crit_chance, crit_mult)"
+      },
+      {
+       "id": "prestige",
+       "feature": "Prestige restarts the run for a permanent power bonus",
+       "player_value": "Restart stronger",
+       "status": "verified",
+       "evidence": "IncrementalSession.cs (Prestige); growth.json (prestige)"
+      },
+      {
+       "id": "offline",
+       "feature": "Offline income at 50% for up to 8 hours",
+       "player_value": "Come back to money earned while away",
+       "status": "verified",
+       "evidence": "growth.json (offline); IncrementalSession.cs (OfflineReward)"
+      },
+      {
+       "id": "weapon_evolution_art",
+       "feature": "The weapon changes its look as it evolves",
+       "player_value": "Watch your weapon transform",
+       "status": "planned"
+      }
+     ],
+     "not_in_game": [
+      {
+       "id": "enemy_waves",
+       "description": "there is one enemy on screen at a time, no waves or hordes",
+       "patterns": [
+        "\\bhordes?\\b",
+        "\\bswarms?\\b",
+        "\\bwaves?\\b",
+        "\\barmies\\b",
+        "몰려오",
+        "몰이사냥",
+        "적 떼",
+        "적 무리",
+        "대규모 적",
+        "수천",
+        "割草",
+        "敌潮",
+        "敵潮",
+        "海量敌",
+        "大量敵",
+        "敵の群れ",
+        "大群"
+       ]
+      },
+      {
+       "id": "multiplayer",
+       "description": "single player only",
+       "patterns": [
+        "\\bmulti[- ]?player\\b",
+        "\\bco-?op\\b",
+        "\\bpvp\\b",
+        "멀티플레이",
+        "협동 플레이",
+        "联机",
+        "聯機",
+        "多人",
+        "マルチプレイ",
+        "協力プレイ"
+       ]
+      },
+      {
+       "id": "characters",
+       "description": "there are no characters or heroes",
+       "patterns": [
+        "\\bheroe?s?\\b",
+        "\\bcharacters?\\b",
+        "캐릭터",
+        "영웅",
+        "角色",
+        "英雄",
+        "キャラクター"
+       ]
+      },
+      {
+       "id": "3d",
+       "description": "the game is 2D",
+       "patterns": [
+        "\\b3d\\b",
+        "3D"
+       ]
+      }
+     ],
+     "brand": {
+      "visual_style": "flat_scifi",
+      "tone": "calm_and_satisfying"
+     },
+     "campaign_goals": [
+      "validate_message_with_testers",
+      "collect_feedback_before_store_page"
+     ],
+     "deliverables": [
+      "key_art",
+      "thumbnail",
+      "app_icon",
+      "store_screenshots",
+      "trailer",
+      "short_form_videos",
+      "localized_description"
+     ],
+     "constraints": {
+      "use_verified_gameplay": true,
+      "require_publish_approval": true,
+      "ad_budget_usd": 0
+     },
+     "extensions": {
+      "marketing-studio": {
+       "source_note": "Features read from the Development Studio starter-kit project kit_incremental on 2026-12-28. It is a prototype with placeholder visuals, not a released game."
+      }
+     }
+    },
+    "strategy_input": {
+     "project_id": "modular_laser_idle",
+     "assessed_by": "Claude (strategist role), 2026-12-28. Ratings are judgement, not market response.",
+     "usp": "One laser you keep improving: upgrades plus lenses and a coil mounted into its core.",
+     "jobs_to_be_done": [
+      {
+       "when": "I have a few spare minutes",
+       "want": "to make one number and one weapon visibly stronger",
+       "so_that": "I feel progress without demanding input"
+      },
+      {
+       "when": "I enjoy optimizing",
+       "want": "to choose parts that change how damage is dealt",
+       "so_that": "my build feels like my own"
+      }
+     ],
+     "feature_benefit_map": [
+      {
+       "feature": "parts",
+       "player_value": "My laser is put together by me",
+       "message": "Pick your parts"
+      },
+      {
+       "feature": "upgrades",
+       "player_value": "I always have a next goal",
+       "message": "Choose what grows next"
+      },
+      {
+       "feature": "boss",
+       "player_value": "A clear test of my build",
+       "message": "30 seconds, one boss"
+      },
+      {
+       "feature": "auto_fire",
+       "player_value": "Progress continues while I watch",
+       "message": "The laser does the rest"
+      }
+     ],
+     "positioning_candidates": [
+      {
+       "id": "build_your_beam",
+       "message": "One laser, your build",
+       "concept": "customization",
+       "features": [
+        "parts",
+        "synergy",
+        "upgrades"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 3,
+        "clarity": 4,
+        "visual": 2,
+        "audience_fit": 4,
+        "distinct_from_competitors": 3
+       },
+       "reason": "Parts are real and named, but the current build shows them only as text and a wider beam."
+      },
+      {
+       "id": "idle_power",
+       "message": "Your laser fights while you decide",
+       "concept": "power_fantasy",
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "offline"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 1,
+        "clarity": 5,
+        "visual": 2,
+        "audience_fit": 3,
+        "distinct_from_competitors": 1
+       },
+       "reason": "Easy to grasp and used by nearly every idle game."
+      },
+      {
+       "id": "boss_clock",
+       "message": "30 seconds to beat the boss",
+       "concept": "challenge",
+       "features": [
+        "boss",
+        "boss_drops"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 2,
+        "clarity": 5,
+        "visual": 3,
+        "audience_fit": 3,
+        "distinct_from_competitors": 2
+       },
+       "reason": "A concrete, filmable tension point."
+      },
+      {
+       "id": "watch_it_transform",
+       "message": "Watch your weapon transform",
+       "concept": "transformation",
+       "features": [
+        "weapon_evolution_art",
+        "wider_beam"
+       ],
+       "ratings": {
+        "truth": 2,
+        "difference": 4,
+        "clarity": 4,
+        "visual": 4,
+        "audience_fit": 4,
+        "distinct_from_competitors": 4
+       },
+       "reason": "Strong hook from the competitor gap list, but the game does not show it yet."
+      },
+      {
+       "id": "wipe_the_hordes",
+       "message": "Melt endless enemy hordes",
+       "concept": "satisfaction",
+       "features": [
+        "auto_fire"
+       ],
+       "ratings": {
+        "truth": 1,
+        "difference": 2,
+        "clarity": 5,
+        "visual": 5,
+        "audience_fit": 4,
+        "distinct_from_competitors": 2
+       },
+       "reason": "Requested campaign direction; the game has one enemy at a time."
+      }
+     ],
+     "personas": [
+      {
+       "id": "incremental_enthusiast",
+       "name": "Incremental Enthusiast",
+       "interests": [
+        "idle progression",
+        "prestige loops",
+        "numbers growing"
+       ],
+       "motivations": [
+        "long-term growth",
+        "optimization"
+       ],
+       "preferred_genres": [
+        "incremental",
+        "idle"
+       ],
+       "preferred_platforms": [
+        "android",
+        "ios",
+        "web"
+       ],
+       "purchasing_motivations": [
+        "remove ads once",
+        "no forced ads"
+       ],
+       "possible_objections": [
+        "shallow systems",
+        "forced or broken ads",
+        "lost saves"
+       ],
+       "marketing_channels": [
+        "reddit r/incremental_games",
+        "itch.io",
+        "TapTap"
+       ],
+       "preferred_creative_types": [
+        "gameplay footage with numbers",
+        "devlog"
+       ],
+       "evidence": [
+        "competitor review themes in competitors.json (The Tower, Unnamed Space Idle)"
+       ],
+       "confidence": "low"
+      },
+      {
+       "id": "build_optimizer",
+       "name": "Build Optimizer",
+       "interests": [
+        "part combinations",
+        "synergies"
+       ],
+       "motivations": [
+        "finding strong builds"
+       ],
+       "preferred_genres": [
+        "gun builder",
+        "backpack battler",
+        "roguelite"
+       ],
+       "preferred_platforms": [
+        "android",
+        "pc"
+       ],
+       "purchasing_motivations": [
+        "build variety"
+       ],
+       "possible_objections": [
+        "one dominant build",
+        "unclear part effects",
+        "only five parts"
+       ],
+       "marketing_channels": [
+        "YouTube Shorts",
+        "Discord"
+       ],
+       "preferred_creative_types": [
+        "before and after",
+        "part showcase"
+       ],
+       "evidence": [
+        "competitor review themes (Gundrobe, Weapon Master)"
+       ],
+       "confidence": "low"
+      },
+      {
+       "id": "casual_idler",
+       "name": "Casual Idler",
+       "interests": [
+        "short sessions",
+        "offline income"
+       ],
+       "motivations": [
+        "relaxation"
+       ],
+       "preferred_genres": [
+        "idle",
+        "casual"
+       ],
+       "preferred_platforms": [
+        "android",
+        "ios"
+       ],
+       "purchasing_motivations": [
+        "convenience"
+       ],
+       "possible_objections": [
+        "plain visuals",
+        "slow early game"
+       ],
+       "marketing_channels": [
+        "TikTok",
+        "Douyin",
+        "YouTube Shorts"
+       ],
+       "preferred_creative_types": [
+        "satisfying short clips"
+       ],
+       "evidence": [],
+       "confidence": "low"
+      }
+     ],
+     "marketability": {
+      "one_sentence": {
+       "score": 2,
+       "evidence": "'An idle game where you upgrade one laser and mount parts' is one sentence."
+      },
+      "three_seconds": {
+       "score": 1,
+       "evidence": "Capture shows a circle, a block and a thin beam that flashes for about 0.06 s per pulse."
+      },
+      "screenshot_genre": {
+       "score": 1,
+       "evidence": "The upgrade panel reads as incremental; the laser is rarely visible in a still."
+      },
+      "strong_visual_moment": {
+       "score": 0,
+       "evidence": "No particles, explosions or death effect in the captured build."
+      },
+      "differentiated": {
+       "score": 1,
+       "evidence": "Socketed parts exist; competitors with part building show them visually."
+      },
+      "repeatable_content": {
+       "score": 1,
+       "evidence": "Upgrades, parts and bosses give devlog topics; footage looks alike across stages."
+      },
+      "visible_progression": {
+       "score": 0,
+       "evidence": "Stage 1 and stage 11 frames look the same apart from numbers."
+      },
+      "shareable_moment": {
+       "score": 1,
+       "evidence": "Timed boss attempts could be shared; no share feature."
+      }
+     },
+     "design_suggestions": [
+      {
+       "to": "design-studio",
+       "suggestion": "Show mounted parts on the emitter and let each lens colour or split the beam.",
+       "why": "Parts are the main difference and are invisible."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Add hit, death and boss effects; keep the beam visible long enough to read.",
+       "why": "No strong frame exists for thumbnails or a 3 second hook."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Emit a game event log (stage, boss kill, part drop, mount) in capture builds.",
+       "why": "Highlight detection would no longer guess from inputs."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Make an Android build with a portrait layout before any mobile store work.",
+       "why": "Campaign platforms are mobile; only web and Windows builds exist."
+      }
+     ],
+     "channels": [
+      {
+       "channel": "itch.io devlog page",
+       "role": "first public feedback with a playable web build",
+       "markets": [
+        "US",
+        "KR"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "reddit r/incremental_games",
+       "role": "feedback from the core genre audience; follow the subreddit rules",
+       "markets": [
+        "US"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "YouTube Shorts",
+       "role": "message test with vertical clips",
+       "markets": [
+        "US",
+        "KR"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "TapTap",
+       "role": "Chinese test page later; publishing in mainland China needs a licence (ISBN) and a local publisher",
+       "markets": [
+        "CN"
+       ],
+       "cost": "free",
+       "needs_approval": true,
+       "status": "blocked_until_legal_check"
+      }
+     ],
+     "budget": {
+      "total_usd": 0,
+      "allocation": {},
+      "note": "No paid advertising while visuals are placeholders."
+     },
+     "launch_strategy": "Do not open a store page or buy traffic yet. Test the message with the playable web build, fix visuals and mobile layout, then re-capture and produce the store set.",
+     "campaigns": [
+      {
+       "campaign_id": "feedback_prototype",
+       "type": "Pre-announcement",
+       "objective": "Learn which of 'your build' or 'boss clock' players repeat back",
+       "target_market": [
+        "US",
+        "KR"
+       ],
+       "target_audience": [
+        "incremental_enthusiast",
+        "build_optimizer"
+       ],
+       "platforms": [
+        "itch",
+        "reddit",
+        "youtube_shorts"
+       ],
+       "start_offset_days": 0,
+       "duration_days": 21,
+       "budget_usd": 0,
+       "expected_metrics": null,
+       "content_plan": [
+        {
+         "day": 0,
+         "content": "itch.io page draft with real screenshots",
+         "asset": "store_screenshots",
+         "depends_on": [
+          "brand",
+          "copy"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        },
+        {
+         "day": 2,
+         "content": "Devlog 1: how parts work",
+         "asset": "developer_update",
+         "depends_on": [
+          "copy"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        },
+        {
+         "day": 5,
+         "content": "Short A: one laser, your build",
+         "asset": "short_build",
+         "depends_on": [
+          "capture",
+          "highlights"
+         ],
+         "languages": [
+          "en"
+         ]
+        },
+        {
+         "day": 9,
+         "content": "Short B: 30 second boss",
+         "asset": "short_boss",
+         "depends_on": [
+          "capture",
+          "highlights"
+         ],
+         "languages": [
+          "en"
+         ]
+        },
+        {
+         "day": 14,
+         "content": "Feedback summary and FAQ",
+         "asset": "community_post",
+         "depends_on": [],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        }
+       ]
+      },
+      {
+       "campaign_id": "store_page_launch",
+       "type": "Store Page Launch",
+       "objective": "Open a mobile store listing",
+       "target_market": [
+        "US",
+        "KR"
+       ],
+       "target_audience": [
+        "incremental_enthusiast",
+        "casual_idler"
+       ],
+       "platforms": [
+        "google_play"
+       ],
+       "start_offset_days": 60,
+       "duration_days": 14,
+       "budget_usd": 0,
+       "expected_metrics": null,
+       "blocked_by": [
+        "no Android build",
+        "placeholder visuals",
+        "no QA release gate"
+       ],
+       "content_plan": [
+        {
+         "day": 0,
+         "content": "Store listing",
+         "asset": "store_page",
+         "depends_on": [
+          "android_build",
+          "qa_release_gate"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "expect": {
+    "output": {
+     "recommended": "build_your_beam"
+    }
+   }
+  },
+  {
+   "name": "a specification that breaks the schema",
+   "capability_id": "marketing.create_strategy",
+   "input": {
+    "spec": {
+     "project_id": "x"
+    },
+    "strategy_input": {
+     "project_id": "modular_laser_idle",
+     "assessed_by": "Claude (strategist role), 2026-12-28. Ratings are judgement, not market response.",
+     "usp": "One laser you keep improving: upgrades plus lenses and a coil mounted into its core.",
+     "jobs_to_be_done": [
+      {
+       "when": "I have a few spare minutes",
+       "want": "to make one number and one weapon visibly stronger",
+       "so_that": "I feel progress without demanding input"
+      },
+      {
+       "when": "I enjoy optimizing",
+       "want": "to choose parts that change how damage is dealt",
+       "so_that": "my build feels like my own"
+      }
+     ],
+     "feature_benefit_map": [
+      {
+       "feature": "parts",
+       "player_value": "My laser is put together by me",
+       "message": "Pick your parts"
+      },
+      {
+       "feature": "upgrades",
+       "player_value": "I always have a next goal",
+       "message": "Choose what grows next"
+      },
+      {
+       "feature": "boss",
+       "player_value": "A clear test of my build",
+       "message": "30 seconds, one boss"
+      },
+      {
+       "feature": "auto_fire",
+       "player_value": "Progress continues while I watch",
+       "message": "The laser does the rest"
+      }
+     ],
+     "positioning_candidates": [
+      {
+       "id": "build_your_beam",
+       "message": "One laser, your build",
+       "concept": "customization",
+       "features": [
+        "parts",
+        "synergy",
+        "upgrades"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 3,
+        "clarity": 4,
+        "visual": 2,
+        "audience_fit": 4,
+        "distinct_from_competitors": 3
+       },
+       "reason": "Parts are real and named, but the current build shows them only as text and a wider beam."
+      },
+      {
+       "id": "idle_power",
+       "message": "Your laser fights while you decide",
+       "concept": "power_fantasy",
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "offline"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 1,
+        "clarity": 5,
+        "visual": 2,
+        "audience_fit": 3,
+        "distinct_from_competitors": 1
+       },
+       "reason": "Easy to grasp and used by nearly every idle game."
+      },
+      {
+       "id": "boss_clock",
+       "message": "30 seconds to beat the boss",
+       "concept": "challenge",
+       "features": [
+        "boss",
+        "boss_drops"
+       ],
+       "ratings": {
+        "truth": 5,
+        "difference": 2,
+        "clarity": 5,
+        "visual": 3,
+        "audience_fit": 3,
+        "distinct_from_competitors": 2
+       },
+       "reason": "A concrete, filmable tension point."
+      },
+      {
+       "id": "watch_it_transform",
+       "message": "Watch your weapon transform",
+       "concept": "transformation",
+       "features": [
+        "weapon_evolution_art",
+        "wider_beam"
+       ],
+       "ratings": {
+        "truth": 2,
+        "difference": 4,
+        "clarity": 4,
+        "visual": 4,
+        "audience_fit": 4,
+        "distinct_from_competitors": 4
+       },
+       "reason": "Strong hook from the competitor gap list, but the game does not show it yet."
+      },
+      {
+       "id": "wipe_the_hordes",
+       "message": "Melt endless enemy hordes",
+       "concept": "satisfaction",
+       "features": [
+        "auto_fire"
+       ],
+       "ratings": {
+        "truth": 1,
+        "difference": 2,
+        "clarity": 5,
+        "visual": 5,
+        "audience_fit": 4,
+        "distinct_from_competitors": 2
+       },
+       "reason": "Requested campaign direction; the game has one enemy at a time."
+      }
+     ],
+     "personas": [
+      {
+       "id": "incremental_enthusiast",
+       "name": "Incremental Enthusiast",
+       "interests": [
+        "idle progression",
+        "prestige loops",
+        "numbers growing"
+       ],
+       "motivations": [
+        "long-term growth",
+        "optimization"
+       ],
+       "preferred_genres": [
+        "incremental",
+        "idle"
+       ],
+       "preferred_platforms": [
+        "android",
+        "ios",
+        "web"
+       ],
+       "purchasing_motivations": [
+        "remove ads once",
+        "no forced ads"
+       ],
+       "possible_objections": [
+        "shallow systems",
+        "forced or broken ads",
+        "lost saves"
+       ],
+       "marketing_channels": [
+        "reddit r/incremental_games",
+        "itch.io",
+        "TapTap"
+       ],
+       "preferred_creative_types": [
+        "gameplay footage with numbers",
+        "devlog"
+       ],
+       "evidence": [
+        "competitor review themes in competitors.json (The Tower, Unnamed Space Idle)"
+       ],
+       "confidence": "low"
+      },
+      {
+       "id": "build_optimizer",
+       "name": "Build Optimizer",
+       "interests": [
+        "part combinations",
+        "synergies"
+       ],
+       "motivations": [
+        "finding strong builds"
+       ],
+       "preferred_genres": [
+        "gun builder",
+        "backpack battler",
+        "roguelite"
+       ],
+       "preferred_platforms": [
+        "android",
+        "pc"
+       ],
+       "purchasing_motivations": [
+        "build variety"
+       ],
+       "possible_objections": [
+        "one dominant build",
+        "unclear part effects",
+        "only five parts"
+       ],
+       "marketing_channels": [
+        "YouTube Shorts",
+        "Discord"
+       ],
+       "preferred_creative_types": [
+        "before and after",
+        "part showcase"
+       ],
+       "evidence": [
+        "competitor review themes (Gundrobe, Weapon Master)"
+       ],
+       "confidence": "low"
+      },
+      {
+       "id": "casual_idler",
+       "name": "Casual Idler",
+       "interests": [
+        "short sessions",
+        "offline income"
+       ],
+       "motivations": [
+        "relaxation"
+       ],
+       "preferred_genres": [
+        "idle",
+        "casual"
+       ],
+       "preferred_platforms": [
+        "android",
+        "ios"
+       ],
+       "purchasing_motivations": [
+        "convenience"
+       ],
+       "possible_objections": [
+        "plain visuals",
+        "slow early game"
+       ],
+       "marketing_channels": [
+        "TikTok",
+        "Douyin",
+        "YouTube Shorts"
+       ],
+       "preferred_creative_types": [
+        "satisfying short clips"
+       ],
+       "evidence": [],
+       "confidence": "low"
+      }
+     ],
+     "marketability": {
+      "one_sentence": {
+       "score": 2,
+       "evidence": "'An idle game where you upgrade one laser and mount parts' is one sentence."
+      },
+      "three_seconds": {
+       "score": 1,
+       "evidence": "Capture shows a circle, a block and a thin beam that flashes for about 0.06 s per pulse."
+      },
+      "screenshot_genre": {
+       "score": 1,
+       "evidence": "The upgrade panel reads as incremental; the laser is rarely visible in a still."
+      },
+      "strong_visual_moment": {
+       "score": 0,
+       "evidence": "No particles, explosions or death effect in the captured build."
+      },
+      "differentiated": {
+       "score": 1,
+       "evidence": "Socketed parts exist; competitors with part building show them visually."
+      },
+      "repeatable_content": {
+       "score": 1,
+       "evidence": "Upgrades, parts and bosses give devlog topics; footage looks alike across stages."
+      },
+      "visible_progression": {
+       "score": 0,
+       "evidence": "Stage 1 and stage 11 frames look the same apart from numbers."
+      },
+      "shareable_moment": {
+       "score": 1,
+       "evidence": "Timed boss attempts could be shared; no share feature."
+      }
+     },
+     "design_suggestions": [
+      {
+       "to": "design-studio",
+       "suggestion": "Show mounted parts on the emitter and let each lens colour or split the beam.",
+       "why": "Parts are the main difference and are invisible."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Add hit, death and boss effects; keep the beam visible long enough to read.",
+       "why": "No strong frame exists for thumbnails or a 3 second hook."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Emit a game event log (stage, boss kill, part drop, mount) in capture builds.",
+       "why": "Highlight detection would no longer guess from inputs."
+      },
+      {
+       "to": "development-studio",
+       "suggestion": "Make an Android build with a portrait layout before any mobile store work.",
+       "why": "Campaign platforms are mobile; only web and Windows builds exist."
+      }
+     ],
+     "channels": [
+      {
+       "channel": "itch.io devlog page",
+       "role": "first public feedback with a playable web build",
+       "markets": [
+        "US",
+        "KR"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "reddit r/incremental_games",
+       "role": "feedback from the core genre audience; follow the subreddit rules",
+       "markets": [
+        "US"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "YouTube Shorts",
+       "role": "message test with vertical clips",
+       "markets": [
+        "US",
+        "KR"
+       ],
+       "cost": "free",
+       "needs_approval": true
+      },
+      {
+       "channel": "TapTap",
+       "role": "Chinese test page later; publishing in mainland China needs a licence (ISBN) and a local publisher",
+       "markets": [
+        "CN"
+       ],
+       "cost": "free",
+       "needs_approval": true,
+       "status": "blocked_until_legal_check"
+      }
+     ],
+     "budget": {
+      "total_usd": 0,
+      "allocation": {},
+      "note": "No paid advertising while visuals are placeholders."
+     },
+     "launch_strategy": "Do not open a store page or buy traffic yet. Test the message with the playable web build, fix visuals and mobile layout, then re-capture and produce the store set.",
+     "campaigns": [
+      {
+       "campaign_id": "feedback_prototype",
+       "type": "Pre-announcement",
+       "objective": "Learn which of 'your build' or 'boss clock' players repeat back",
+       "target_market": [
+        "US",
+        "KR"
+       ],
+       "target_audience": [
+        "incremental_enthusiast",
+        "build_optimizer"
+       ],
+       "platforms": [
+        "itch",
+        "reddit",
+        "youtube_shorts"
+       ],
+       "start_offset_days": 0,
+       "duration_days": 21,
+       "budget_usd": 0,
+       "expected_metrics": null,
+       "content_plan": [
+        {
+         "day": 0,
+         "content": "itch.io page draft with real screenshots",
+         "asset": "store_screenshots",
+         "depends_on": [
+          "brand",
+          "copy"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        },
+        {
+         "day": 2,
+         "content": "Devlog 1: how parts work",
+         "asset": "developer_update",
+         "depends_on": [
+          "copy"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        },
+        {
+         "day": 5,
+         "content": "Short A: one laser, your build",
+         "asset": "short_build",
+         "depends_on": [
+          "capture",
+          "highlights"
+         ],
+         "languages": [
+          "en"
+         ]
+        },
+        {
+         "day": 9,
+         "content": "Short B: 30 second boss",
+         "asset": "short_boss",
+         "depends_on": [
+          "capture",
+          "highlights"
+         ],
+         "languages": [
+          "en"
+         ]
+        },
+        {
+         "day": 14,
+         "content": "Feedback summary and FAQ",
+         "asset": "community_post",
+         "depends_on": [],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        }
+       ]
+      },
+      {
+       "campaign_id": "store_page_launch",
+       "type": "Store Page Launch",
+       "objective": "Open a mobile store listing",
+       "target_market": [
+        "US",
+        "KR"
+       ],
+       "target_audience": [
+        "incremental_enthusiast",
+        "casual_idler"
+       ],
+       "platforms": [
+        "google_play"
+       ],
+       "start_offset_days": 60,
+       "duration_days": 14,
+       "budget_usd": 0,
+       "expected_metrics": null,
+       "blocked_by": [
+        "no Android build",
+        "placeholder visuals",
+        "no QA release gate"
+       ],
+       "content_plan": [
+        {
+         "day": 0,
+         "content": "Store listing",
+         "asset": "store_page",
+         "depends_on": [
+          "android_build",
+          "qa_release_gate"
+         ],
+         "languages": [
+          "en",
+          "ko"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "expect": {
+    "error_code": "SCHEMA_VALIDATION_FAILED",
+    "error_category": "validation"
+   }
+  },
+  {
+   "name": "store pages in two languages",
+   "capability_id": "marketing.render_store_pages",
+   "input": {
+    "spec": {
+     "project_id": "modular_laser_idle",
+     "game_title": "Incremental Laser",
+     "title_status": "working",
+     "developer": "unknown",
+     "genre": [
+      "incremental",
+      "idle",
+      "weapon_parts"
+     ],
+     "platforms": [
+      "android",
+      "ios"
+     ],
+     "available_builds": [],
+     "build_stage": "prototype",
+     "target_markets": [
+      "US",
+      "CN",
+      "KR"
+     ],
+     "languages_in_game": [
+      "en"
+     ],
+     "price_model": null,
+     "release_date": null,
+     "features": [
+      {
+       "id": "auto_fire",
+       "feature": "The laser fires pulses at the current enemy automatically",
+       "player_value": "Your laser keeps fighting without input",
+       "status": "verified",
+       "evidence": "Projects/kit_incremental/Assets/Game/Scripts/IncrementalSession.cs (Tick, Pulse); capture laser_progression_001"
+      },
+      {
+       "id": "tap_income",
+       "feature": "Tapping the screen earns money",
+       "player_value": "Tap to speed up your first upgrades",
+       "status": "verified",
+       "evidence": "IncrementalHud.cs (Tap button); capture laser_progression_001"
+      },
+      {
+       "id": "upgrades",
+       "feature": "6 upgrade tracks: Laser Power, Pulse Rate, Focus Lens, Core Overdrive, Salvage Drone, Tap Value",
+       "player_value": "Choose what grows next: damage, fire rate, critical hits or income",
+       "status": "verified",
+       "evidence": "Assets/Game/Data/growth.json; capture laser_progression_001"
+      },
+      {
+       "id": "drone_income",
+       "feature": "Salvage Drone adds income over time",
+       "player_value": "Money keeps coming in while you decide",
+       "status": "verified",
+       "evidence": "growth.json (drone); HUD shows +N/s in the capture"
+      },
+      {
+       "id": "parts",
+       "feature": "Laser parts: a core with sockets for lenses and a coil; Basic Core, Heavy Core, Red Lens, Split Lens, Fast Coil",
+       "player_value": "Mount parts to change how your laser behaves",
+       "status": "verified",
+       "evidence": "Assets/Game/Data/parts.json; IncrementalSession.cs (Loadout)"
+      },
+      {
+       "id": "synergy",
+       "feature": "Mounting 2 fire parts activates the Inferno synergy, which multiplies damage",
+       "player_value": "Some part pairs are stronger together",
+       "status": "verified",
+       "evidence": "parts.json (synergies)"
+      },
+      {
+       "id": "wider_beam",
+       "feature": "Split Lens adds a beam, drawn as a wider laser",
+       "player_value": "See your laser get thicker",
+       "status": "verified",
+       "evidence": "IncrementalView.cs (beam.widthMultiplier)"
+      },
+      {
+       "id": "boss",
+       "feature": "Every 10th stage is a boss with a 30 second limit",
+       "player_value": "Beat the boss before time runs out",
+       "status": "verified",
+       "evidence": "growth.json (stages.boss_every, boss_time_limit_s)"
+      },
+      {
+       "id": "boss_drops",
+       "feature": "Bosses can drop laser parts",
+       "player_value": "A boss win can give you a new part",
+       "status": "verified",
+       "evidence": "IncrementalSession.cs (LootTable); parts.json (boss_drops)"
+      },
+      {
+       "id": "crit",
+       "feature": "Critical hits, raised by the Focus Lens upgrade",
+       "player_value": "Lucky pulses hit harder",
+       "status": "verified",
+       "evidence": "growth.json (crit_chance, crit_mult)"
+      },
+      {
+       "id": "prestige",
+       "feature": "Prestige restarts the run for a permanent power bonus",
+       "player_value": "Restart stronger",
+       "status": "verified",
+       "evidence": "IncrementalSession.cs (Prestige); growth.json (prestige)"
+      },
+      {
+       "id": "offline",
+       "feature": "Offline income at 50% for up to 8 hours",
+       "player_value": "Come back to money earned while away",
+       "status": "verified",
+       "evidence": "growth.json (offline); IncrementalSession.cs (OfflineReward)"
+      },
+      {
+       "id": "weapon_evolution_art",
+       "feature": "The weapon changes its look as it evolves",
+       "player_value": "Watch your weapon transform",
+       "status": "planned"
+      }
+     ],
+     "not_in_game": [
+      {
+       "id": "enemy_waves",
+       "description": "there is one enemy on screen at a time, no waves or hordes",
+       "patterns": [
+        "\\bhordes?\\b",
+        "\\bswarms?\\b",
+        "\\bwaves?\\b",
+        "\\barmies\\b",
+        "몰려오",
+        "몰이사냥",
+        "적 떼",
+        "적 무리",
+        "대규모 적",
+        "수천",
+        "割草",
+        "敌潮",
+        "敵潮",
+        "海量敌",
+        "大量敵",
+        "敵の群れ",
+        "大群"
+       ]
+      },
+      {
+       "id": "multiplayer",
+       "description": "single player only",
+       "patterns": [
+        "\\bmulti[- ]?player\\b",
+        "\\bco-?op\\b",
+        "\\bpvp\\b",
+        "멀티플레이",
+        "협동 플레이",
+        "联机",
+        "聯機",
+        "多人",
+        "マルチプレイ",
+        "協力プレイ"
+       ]
+      },
+      {
+       "id": "characters",
+       "description": "there are no characters or heroes",
+       "patterns": [
+        "\\bheroe?s?\\b",
+        "\\bcharacters?\\b",
+        "캐릭터",
+        "영웅",
+        "角色",
+        "英雄",
+        "キャラクター"
+       ]
+      },
+      {
+       "id": "3d",
+       "description": "the game is 2D",
+       "patterns": [
+        "\\b3d\\b",
+        "3D"
+       ]
+      }
+     ],
+     "brand": {
+      "visual_style": "flat_scifi",
+      "tone": "calm_and_satisfying"
+     },
+     "campaign_goals": [
+      "validate_message_with_testers",
+      "collect_feedback_before_store_page"
+     ],
+     "deliverables": [
+      "key_art",
+      "thumbnail",
+      "app_icon",
+      "store_screenshots",
+      "trailer",
+      "short_form_videos",
+      "localized_description"
+     ],
+     "constraints": {
+      "use_verified_gameplay": true,
+      "require_publish_approval": true,
+      "ad_budget_usd": 0
+     },
+     "extensions": {
+      "marketing-studio": {
+       "source_note": "Features read from the Development Studio starter-kit project kit_incremental on 2026-12-28. It is a prototype with placeholder visuals, not a released game."
+      }
+     }
+    },
+    "copy_deck": {
+     "project_id": "modular_laser_idle",
+     "version": "1",
+     "source_language": "en",
+     "authored_by": "Claude (copywriter and localization roles), 2026-12-28",
+     "review_status": {
+      "en": "needs_native_review",
+      "ko": "needs_native_review",
+      "zh-CN": "needs_native_review",
+      "zh-TW": "needs_native_review",
+      "ja": "needs_native_review"
+     },
+     "audience": "incremental and build-optimizer players (hypothesis)",
+     "campaign_objective": "validate_message_with_testers",
+     "tone": "calm, precise, satisfying",
+     "approval_status": "not_requested",
+     "items": {
+      "tagline": {
+       "features": [
+        "auto_fire",
+        "parts"
+       ],
+       "text": {
+        "en": "Build your beam.",
+        "ko": "나만의 빔을 만들어라",
+        "zh-CN": "打造你的光束",
+        "zh-TW": "打造你的光束",
+        "ja": "自分だけのビームを作れ"
+       }
+      },
+      "one_line_pitch": {
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "parts"
+       ],
+       "text": {
+        "en": "An idle game where you upgrade one laser and mount parts that change how it fires.",
+        "ko": "레이저 하나를 키우고 부품을 끼워 발사 방식을 바꾸는 방치형 게임.",
+        "zh-CN": "升级一门激光炮、装配部件改变射击方式的放置游戏。",
+        "zh-TW": "升級一門雷射砲、裝配零件改變射擊方式的放置遊戲。",
+        "ja": "1本のレーザーを強化し、パーツで撃ち方を変える放置ゲーム。"
+       }
+      },
+      "elevator_pitch": {
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "parts",
+        "boss",
+        "boss_drops"
+       ],
+       "text": {
+        "en": "Your laser fires on its own. You decide how it grows: buy upgrades, mount lenses and coils, and push to the boss stages, where a win can drop a new part.",
+        "ko": "레이저는 알아서 발사됩니다. 어떻게 키울지는 당신이 정합니다. 업그레이드를 사고, 렌즈와 코일을 장착해 보스 스테이지까지 밀어붙이세요. 보스를 잡으면 새 부품이 나올 수 있습니다.",
+        "zh-CN": "激光会自动开火，成长方向由你决定：购买升级，装上透镜和线圈，一路推进到首领关卡。击败首领有机会掉落新部件。",
+        "zh-TW": "雷射會自動開火，成長方向由你決定：購買升級，裝上透鏡和線圈，一路推進到首領關卡。擊敗首領有機會掉落新零件。",
+        "ja": "レーザーは自動で発射されます。どう育てるかはあなた次第。強化を買い、レンズとコイルを装着してボスステージを目指しましょう。ボスを倒すと新しいパーツが落ちることがあります。"
+       }
+      },
+      "google_title": {
+       "features": [],
+       "text": {
+        "en": "Incremental Laser",
+        "ko": "인크리멘탈 레이저",
+        "zh-CN": "增量激光",
+        "zh-TW": "增量雷射",
+        "ja": "インクリメンタルレーザー"
+       }
+      },
+      "google_short": {
+       "features": [
+        "upgrades",
+        "parts",
+        "boss"
+       ],
+       "text": {
+        "en": "Upgrade one laser, mount lenses and coils, and beat timed bosses.",
+        "ko": "레이저를 업그레이드하고 렌즈와 코일을 장착해 시간제한 보스를 잡으세요.",
+        "zh-CN": "升级激光，装配透镜和线圈，在限时内击败首领。",
+        "zh-TW": "升級雷射，裝配透鏡和線圈，在時限內擊敗首領。",
+        "ja": "レーザーを強化し、レンズとコイルを装着して時間制限ボスを倒そう。"
+       }
+      },
+      "google_full": {
+       "features": [
+        "auto_fire",
+        "tap_income",
+        "upgrades",
+        "drone_income",
+        "parts",
+        "synergy",
+        "wider_beam",
+        "boss",
+        "boss_drops",
+        "crit",
+        "prestige",
+        "offline"
+       ],
+       "text": {
+        "en": "Your laser fires by itself. You make it stronger.\n\nTAP AND UPGRADE\nTap to earn your first money, then choose between Laser Power, Pulse Rate, Focus Lens, Core Overdrive, Salvage Drone and Tap Value.\n\nMOUNT PARTS\nA core holds lenses and a coil. Try the Red Lens, the Split Lens, the Fast Coil and the Heavy Core. Two fire parts together activate the Inferno synergy. The Split Lens makes the beam wider.\n\nBOSS STAGES\nEvery 10th stage is a boss with a 30 second limit. A boss win can drop a new part.\n\nKEEP GROWING\nThe Salvage Drone adds income over time. Offline income is 50% for up to 8 hours. Prestige restarts the run for a permanent power bonus.\n\nIn-game text is English.",
+        "ko": "레이저는 알아서 쏩니다. 당신은 더 강하게 만드세요.\n\n탭하고 업그레이드\n처음에는 탭으로 돈을 모으고, 레이저 파워, 연사 속도, 집속 렌즈, 코어 오버드라이브, 수거 드론, 탭 가치 중에서 골라 키웁니다.\n\n부품 장착\n코어에는 렌즈와 코일을 끼울 수 있습니다. 레드 렌즈, 스플릿 렌즈, 고속 코일, 헤비 코어를 써 보세요. 화염 부품 2개를 함께 끼우면 인페르노 시너지가 켜집니다. 스플릿 렌즈는 빔을 더 굵게 만듭니다.\n\n보스 스테이지\n10스테이지마다 제한 시간 30초의 보스가 나옵니다. 보스를 잡으면 새 부품이 나올 수 있습니다.\n\n계속 성장\n수거 드론은 시간이 지날수록 수입을 더해 줍니다. 오프라인 수입은 50%이며 최대 8시간까지 쌓입니다. 프레스티지를 하면 영구 파워 보너스를 받고 다시 시작합니다.\n\n게임 내 텍스트는 영어입니다.",
+        "zh-CN": "激光自动开火，你负责让它变强。\n\n点击与升级\n先点击赚到第一笔资金，再从激光威力、射速、聚焦透镜、核心过载、回收无人机、点击收益中选择升级。\n\n装配部件\n核心可装入透镜和线圈。试试红色透镜、分光透镜、高速线圈和重型核心。同时装上2个火焰部件会触发烈焰协同。分光透镜会让光束变得更粗。\n\n首领关卡\n每10关出现一个限时30秒的首领。击败首领有机会掉落新部件。\n\n持续成长\n回收无人机会持续带来收入。离线收益为50%，最长累积8小时。重置进度可获得永久威力加成。\n\n游戏内文字为英文。",
+        "zh-TW": "雷射自動開火，你負責讓它變強。\n\n點擊與升級\n先點擊賺到第一筆資金，再從雷射威力、射速、聚焦透鏡、核心超載、回收無人機、點擊收益中選擇升級。\n\n裝配零件\n核心可裝入透鏡和線圈。試試紅色透鏡、分光透鏡、高速線圈和重型核心。同時裝上2個火焰零件會觸發烈焰協同。分光透鏡會讓光束變得更粗。\n\n首領關卡\n每10關出現一個限時30秒的首領。擊敗首領有機會掉落新零件。\n\n持續成長\n回收無人機會持續帶來收入。離線收益為50%，最長累積8小時。重置進度可獲得永久威力加成。\n\n遊戲內文字為英文。",
+        "ja": "レーザーは自動で撃ちます。あなたは強くするだけ。\n\nタップして強化\n最初はタップで資金を稼ぎ、レーザー出力、発射速度、フォーカスレンズ、コアオーバードライブ、回収ドローン、タップ収入から選んで強化します。\n\nパーツを装着\nコアにはレンズとコイルを装着できます。レッドレンズ、スプリットレンズ、高速コイル、ヘビーコアを試しましょう。火属性パーツを2個そろえるとインフェルノのシナジーが発動します。スプリットレンズはビームを太くします。\n\nボスステージ\n10ステージごとに制限時間30秒のボスが登場します。倒すと新しいパーツが落ちることがあります。\n\n成長は続く\n回収ドローンは時間とともに収入を増やします。オフライン収入は50%で、最大8時間分たまります。プレステージすると永続の出力ボーナスを得て最初からやり直せます。\n\nゲーム内の文字は英語です。"
+       }
+      },
+      "apple_name": {
+       "features": [],
+       "text": {
+        "en": "Incremental Laser",
+        "ko": "인크리멘탈 레이저",
+        "zh-CN": "增量激光",
+        "zh-TW": "增量雷射",
+        "ja": "インクリメンタルレーザー"
+       }
+      },
+      "apple_subtitle": {
+       "features": [
+        "parts",
+        "auto_fire"
+       ],
+       "text": {
+        "en": "Mount parts. Grow one beam.",
+        "ko": "부품을 끼워 키우는 하나의 빔",
+        "zh-CN": "装部件，养一束激光",
+        "zh-TW": "裝零件，養一束雷射",
+        "ja": "パーツで育てる1本のビーム"
+       }
+      },
+      "apple_keywords": {
+       "features": [
+        "parts",
+        "upgrades",
+        "offline",
+        "boss"
+       ],
+       "text": {
+        "en": "idle,incremental,laser,upgrade,parts,boss,offline,lens,clicker",
+        "ko": "방치형,인크리멘탈,레이저,업그레이드,부품,보스,오프라인,렌즈,키우기",
+        "zh-CN": "放置,增量,激光,升级,部件,首领,离线,透镜,挂机",
+        "zh-TW": "放置,增量,雷射,升級,零件,首領,離線,透鏡,掛機",
+        "ja": "放置,インクリメンタル,レーザー,強化,パーツ,ボス,オフライン,レンズ"
+       }
+      },
+      "steam_short": {
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "parts",
+        "boss"
+       ],
+       "text": {
+        "en": "An idle game about one laser. It fires on its own; you choose its upgrades, mount lenses and coils, and race the clock against a boss every 10th stage.",
+        "ko": "레이저 하나를 키우는 방치형 게임. 발사는 자동이고, 업그레이드와 렌즈·코일 장착은 당신의 몫입니다. 10스테이지마다 나오는 보스는 제한 시간 안에 잡아야 합니다.",
+        "zh-CN": "围绕一门激光炮的放置游戏。开火全自动，升级与透镜、线圈的装配由你决定，每10关的首领需要在限时内击败。",
+        "zh-TW": "圍繞一門雷射砲的放置遊戲。開火全自動，升級與透鏡、線圈的裝配由你決定，每10關的首領需要在時限內擊敗。",
+        "ja": "1本のレーザーを育てる放置ゲーム。発射は自動、強化とレンズ・コイルの装着はあなた次第。10ステージごとのボスは制限時間内に倒しましょう。"
+       }
+      },
+      "steam_about": {
+       "features": [
+        "auto_fire",
+        "upgrades",
+        "parts",
+        "synergy",
+        "wider_beam",
+        "boss",
+        "boss_drops",
+        "prestige",
+        "offline"
+       ],
+       "text": {
+        "en": "One emitter, one beam, your choices.\n\n• The laser fires automatically\n• Upgrades for damage, fire rate, critical hits and income\n• Lenses and coils mounted into a core, with an Inferno synergy for 2 fire parts\n• A boss every 10th stage, 30 seconds to beat it, and parts as drops\n• Prestige and offline income for up to 8 hours",
+        "ko": "발사대 하나, 빔 하나, 그리고 당신의 선택.\n\n• 레이저는 자동으로 발사\n• 공격력, 연사 속도, 치명타, 수입 업그레이드\n• 코어에 렌즈와 코일 장착, 화염 부품 2개로 인페르노 시너지\n• 10스테이지마다 보스, 제한 시간 30초, 부품 드롭\n• 프레스티지와 최대 8시간 오프라인 수입",
+        "zh-CN": "一座发射台，一束光，全看你的选择。\n\n• 激光自动开火\n• 伤害、射速、暴击与收入升级\n• 透镜与线圈装入核心，2个火焰部件触发烈焰协同\n• 每10关一个首领，限时30秒，可掉落部件\n• 重置进度与最长8小时离线收益",
+        "zh-TW": "一座發射台，一束光，全看你的選擇。\n\n• 雷射自動開火\n• 傷害、射速、爆擊與收入升級\n• 透鏡與線圈裝入核心，2個火焰零件觸發烈焰協同\n• 每10關一個首領，限時30秒，可掉落零件\n• 重置進度與最長8小時離線收益",
+        "ja": "発射台はひとつ、ビームは1本、選ぶのはあなた。\n\n• レーザーは自動で発射\n• 攻撃力、発射速度、クリティカル、収入の強化\n• コアにレンズとコイルを装着、火属性2個でインフェルノ\n• 10ステージごとにボス、制限時間30秒、パーツドロップ\n• プレステージと最大8時間のオフライン収入"
+       }
+      },
+      "ad_copy_power": {
+       "features": [
+        "upgrades",
+        "auto_fire"
+       ],
+       "text": {
+        "en": "The laser fires. You decide what grows.",
+        "ko": "발사는 자동. 무엇을 키울지는 당신이.",
+        "zh-CN": "开火交给激光，成长交给你。",
+        "zh-TW": "開火交給雷射，成長交給你。",
+        "ja": "撃つのはレーザー、育てるのはあなた。"
+       }
+      },
+      "ad_copy_parts": {
+       "features": [
+        "parts",
+        "synergy"
+       ],
+       "text": {
+        "en": "Red Lens or Split Lens? Your beam, your parts.",
+        "ko": "레드 렌즈? 스플릿 렌즈? 빔은 당신 마음대로.",
+        "zh-CN": "红色透镜还是分光透镜？你的光束你做主。",
+        "zh-TW": "紅色透鏡還是分光透鏡？你的光束你作主。",
+        "ja": "レッドレンズかスプリットレンズか。ビームは自分で決める。"
+       }
+      },
+      "ad_copy_boss": {
+       "features": [
+        "boss",
+        "boss_drops"
+       ],
+       "text": {
+        "en": "30 seconds. One boss. Is your beam ready?",
+        "ko": "30초. 보스 하나. 당신의 빔은 준비됐나요?",
+        "zh-CN": "30秒，一个首领，你的光束够强吗？",
+        "zh-TW": "30秒，一個首領，你的光束夠強嗎？",
+        "ja": "30秒、ボス1体。そのビームで足りる？"
+       }
+      },
+      "video_caption": {
+       "features": [
+        "upgrades",
+        "auto_fire"
+       ],
+       "text": {
+        "en": "From the first pulse to stage 10 and beyond #idlegame #incremental",
+        "ko": "첫 발부터 10스테이지 너머까지 #방치형게임 #인크리멘탈",
+        "zh-CN": "从第一发到第10关之后 #放置游戏 #增量游戏",
+        "zh-TW": "從第一發到第10關之後 #放置遊戲 #增量遊戲",
+        "ja": "最初の1発から10ステージの先へ #放置ゲーム"
+       }
+      },
+      "social_post": {
+       "features": [
+        "auto_fire",
+        "parts",
+        "boss"
+       ],
+       "text": {
+        "en": "Prototype footage: the laser fires on its own, parts change how it behaves, and every 10th stage is a timed boss. What would you upgrade first?",
+        "ko": "프로토타입 영상입니다. 레이저는 알아서 쏘고, 부품이 동작을 바꾸고, 10스테이지마다 시간제한 보스가 나옵니다. 여러분은 무엇부터 올리시겠어요?",
+        "zh-CN": "原型实机画面：激光自动开火，部件改变它的表现，每10关有一个限时首领。你会先升级什么？",
+        "zh-TW": "原型實機畫面：雷射自動開火，零件改變它的表現，每10關有一個限時首領。你會先升級什麼？",
+        "ja": "プロトタイプの映像です。レーザーは自動で撃ち、パーツで挙動が変わり、10ステージごとに時間制限ボスが出ます。最初に何を強化しますか？"
+       }
+      },
+      "developer_update": {
+       "features": [
+        "upgrades",
+        "parts",
+        "boss"
+       ],
+       "text": {
+        "en": "Dev update: upgrades, laser parts and timed boss stages are playable in the current prototype. Visuals are still placeholders.",
+        "ko": "개발 소식: 현재 프로토타입에서 업그레이드, 레이저 부품, 시간제한 보스 스테이지를 플레이할 수 있습니다. 그래픽은 아직 임시입니다.",
+        "zh-CN": "开发进度：当前原型已可体验升级、激光部件和限时首领关卡，画面仍为临时素材。",
+        "zh-TW": "開發進度：目前原型已可體驗升級、雷射零件和限時首領關卡，畫面仍為暫代素材。",
+        "ja": "開発状況：現在のプロトタイプでは強化、レーザーパーツ、時間制限ボスステージが遊べます。見た目はまだ仮素材です。"
+       }
+      },
+      "cta": {
+       "features": [],
+       "text": {
+        "en": "Follow development",
+        "ko": "개발 소식 받아보기",
+        "zh-CN": "关注开发进度",
+        "zh-TW": "追蹤開發進度",
+        "ja": "開発状況をフォロー"
+       }
+      },
+      "language_notice": {
+       "features": [],
+       "text": {
+        "en": "In-game text: English.",
+        "ko": "게임 내 텍스트: 영어",
+        "zh-CN": "游戏内文字：英文",
+        "zh-TW": "遊戲內文字：英文",
+        "ja": "ゲーム内テキスト：英語"
+       }
+      },
+      "shot_core": {
+       "features": [
+        "auto_fire",
+        "tap_income"
+       ],
+       "text": {
+        "en": "Tap to start. The laser does the rest.",
+        "ko": "탭으로 시작하면 레이저가 알아서",
+        "zh-CN": "点击开始，剩下交给激光",
+        "zh-TW": "點擊開始，剩下交給雷射",
+        "ja": "タップで開始、あとはレーザーにおまかせ"
+       }
+      },
+      "shot_upgrade": {
+       "features": [
+        "upgrades"
+       ],
+       "text": {
+        "en": "Choose what grows next",
+        "ko": "다음에 키울 것을 고르세요",
+        "zh-CN": "决定下一步升级什么",
+        "zh-TW": "決定下一步升級什麼",
+        "ja": "次に伸ばすものを選ぼう"
+       }
+      },
+      "shot_parts": {
+       "features": [
+        "parts"
+       ],
+       "text": {
+        "en": "Mount parts into your core",
+        "ko": "코어에 부품을 장착하세요",
+        "zh-CN": "把部件装进核心",
+        "zh-TW": "把零件裝進核心",
+        "ja": "コアにパーツを装着"
+       }
+      },
+      "shot_boss": {
+       "features": [
+        "boss",
+        "boss_drops"
+       ],
+       "text": {
+        "en": "A boss every 10th stage",
+        "ko": "10스테이지마다 보스",
+        "zh-CN": "每10关一个首领",
+        "zh-TW": "每10關一個首領",
+        "ja": "10ステージごとにボス"
+       }
+      },
+      "shot_idle": {
+       "features": [
+        "drone_income",
+        "offline"
+       ],
+       "text": {
+        "en": "Income keeps coming in",
+        "ko": "수입은 계속 쌓입니다",
+        "zh-CN": "收入持续到账",
+        "zh-TW": "收入持續入帳",
+        "ja": "収入はたまり続ける"
+       }
+      },
+      "hook_growth": {
+       "features": [
+        "upgrades"
+       ],
+       "text": {
+        "en": "Watch the numbers climb",
+        "ko": "숫자가 올라가는 걸 보세요",
+        "zh-CN": "看着数字往上涨",
+        "zh-TW": "看著數字往上漲",
+        "ja": "数字が伸びていく"
+       }
+      },
+      "hook_build": {
+       "features": [
+        "parts"
+       ],
+       "text": {
+        "en": "One laser. Your build.",
+        "ko": "레이저 하나, 조합은 내 마음",
+        "zh-CN": "一门激光，你来配装",
+        "zh-TW": "一門雷射，你來配裝",
+        "ja": "レーザー1本、組み方は自由"
+       }
+      },
+      "hook_boss": {
+       "features": [
+        "boss"
+       ],
+       "text": {
+        "en": "Can you reach the boss?",
+        "ko": "보스까지 갈 수 있을까?",
+        "zh-CN": "你能打到首领吗？",
+        "zh-TW": "你能打到首領嗎？",
+        "ja": "ボスまで行ける？"
+       }
+      },
+      "thumb_power": {
+       "features": [
+        "upgrades"
+       ],
+       "text": {
+        "en": "GROW ONE LASER",
+        "ko": "레이저 하나 키우기",
+        "zh-CN": "养成一门激光炮",
+        "zh-TW": "養成一門雷射砲",
+        "ja": "1本のレーザーを育てる"
+       }
+      },
+      "thumb_challenge": {
+       "features": [
+        "boss"
+       ],
+       "text": {
+        "en": "BOSS: 30 SECONDS",
+        "ko": "보스 제한 30초",
+        "zh-CN": "首领限时30秒",
+        "zh-TW": "首領限時30秒",
+        "ja": "ボス制限30秒"
+       }
+      },
+      "thumb_customization": {
+       "features": [
+        "parts"
+       ],
+       "text": {
+        "en": "PICK YOUR PARTS",
+        "ko": "부품을 골라라",
+        "zh-CN": "选择你的部件",
+        "zh-TW": "選擇你的零件",
+        "ja": "パーツを選べ"
+       }
+      },
+      "thumb_transformation": {
+       "features": [
+        "upgrades"
+       ],
+       "text": {
+        "en": "STAGE 1 → LATER",
+        "ko": "1스테이지 → 그 이후",
+        "zh-CN": "第1关 → 后期",
+        "zh-TW": "第1關 → 後期",
+        "ja": "ステージ1 → その先"
+       }
+      },
+      "thumb_gameplay": {
+       "features": [
+        "auto_fire",
+        "upgrades"
+       ],
+       "text": {
+        "en": "Idle laser upgrades",
+        "ko": "방치형 레이저 업그레이드",
+        "zh-CN": "放置激光升级",
+        "zh-TW": "放置雷射升級",
+        "ja": "放置レーザー強化"
+       }
+      },
+      "end_card": {
+       "features": [],
+       "text": {
+        "en": "Prototype in development",
+        "ko": "개발 중인 프로토타입",
+        "zh-CN": "开发中的原型",
+        "zh-TW": "開發中的原型",
+        "ja": "開発中のプロトタイプ"
+       }
+      },
+      "disclaimer": {
+       "features": [],
+       "text": {
+        "en": "Prototype gameplay footage",
+        "ko": "프로토타입 플레이 화면",
+        "zh-CN": "原型实机画面",
+        "zh-TW": "原型實機畫面",
+        "ja": "プロトタイプのプレイ画面"
+       }
+      }
+     }
+    },
+    "languages": [
+     "en",
+     "ko"
+    ],
+    "platforms": [
+     "google_play"
+    ]
+   },
+   "expect": {
+    "output": {
+     "pages": 2,
+     "blocked_or_failed": 0
+    }
+   }
+  },
+  {
+   "name": "highlights of a fixture video",
+   "capability_id": "marketing.detect_highlights",
+   "input": {
+    "count": 2,
+    "clip_seconds": 2
+   },
+   "artifacts": [
+    {
+     "role": "video",
+     "artifact_type": "video",
+     "file": "tests/fixtures/contract/fixture_clip.mp4"
+    }
+   ],
+   "expect": {
+    "output": {
+     "clips": 2
+    }
+   }
+  },
+  {
+   "name": "a header capsule of the right size",
+   "capability_id": "marketing.validate_asset",
+   "input": {
+    "spec_id": "steam.header_capsule"
+   },
+   "artifacts": [
+    {
+     "role": "asset",
+     "artifact_type": "image",
+     "file": "tests/fixtures/contract/header_ok.png"
+    }
+   ],
+   "expect": {
+    "output": {
+     "verdict": "WARNING"
+    }
+   }
+  },
+  {
+   "name": "an unknown platform specification",
+   "capability_id": "marketing.validate_asset",
+   "input": {
+    "spec_id": "steam.nope"
+   },
+   "artifacts": [
+    {
+     "role": "asset",
+     "artifact_type": "image",
+     "file": "tests/fixtures/contract/header_ok.png"
+    }
+   ],
+   "expect": {
+    "error_code": "UNKNOWN_PLATFORM_SPEC"
+   }
+  },
+  {
+   "name": "capture of the test fixture page",
+   "capability_id": "marketing.capture_gameplay",
+   "input": {
+    "scenario": {
+     "capture_id": "fixture_capture",
+     "project_id": "contract_fixture",
+     "web_build": "tests/fixtures/web_game",
+     "ready_script": "window.fixtureReady===true",
+     "duration_seconds": 3,
+     "viewport": [
+      640,
+      360
+     ],
+     "scale": 1,
+     "settle_seconds": 1,
+     "actions": [
+      {
+       "action": "click",
+       "x": 100,
+       "y": 200,
+       "t": 1.0,
+       "label": "fixture_click"
+      }
+     ]
+    }
+   },
+   "expect": {
+    "output": {
+     "inputs": 1
+    }
+   }
+  }
+ ],
+ "refused_inputs": [
+  {
+   "name": "missing specification",
+   "capability_id": "marketing.create_strategy",
+   "input": {}
+  },
+  {
+   "name": "unknown field",
+   "capability_id": "marketing.validate_asset",
+   "input": {
+    "spec_id": "steam.header_capsule",
+    "publish": true
+   }
+  }
+ ]
+}

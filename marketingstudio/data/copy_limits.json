@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-28",
+  "limits": {
+    "google_title": {"max_chars": 30, "status": "verified_official", "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+    "google_short": {"max_chars": 80, "status": "verified_official", "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+    "google_full": {"max_chars": 4000, "status": "verified_official", "source": "https://support.google.com/googleplay/android-developer/answer/9859152"},
+    "apple_name": {"max_chars": 30, "status": "verified_official", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information"},
+    "apple_subtitle": {"max_chars": 30, "status": "verified_official", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-information"},
+    "apple_promotional": {"max_chars": 170, "status": "verified_official", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information"},
+    "apple_description": {"max_chars": 4000, "status": "verified_official", "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information"},
+    "apple_keywords": {"max_chars": 100, "status": "unverified", "source": null, "note": "Not found on the pages read on 2026-12-28; treat as a working limit."},
+    "steam_short": {"max_chars": 300, "status": "unverified", "source": "https://partner.steamgames.com/doc/store/page/description", "note": "The official page says only 'a few hundred characters'."}
+  },
+  "store_metadata_bans": {
+    "status": "verified_official",
+    "source": "https://support.google.com/googleplay/android-developer/answer/9898842",
+    "note": "Google Play bans ranking claims (#1, best game ever), price or promotion text in titles, and emojis in the title."
+  }
+}

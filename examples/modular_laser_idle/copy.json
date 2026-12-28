@@ -1,0 +1,467 @@
+{
+ "project_id": "modular_laser_idle",
+ "version": "1",
+ "source_language": "en",
+ "authored_by": "Claude (copywriter and localization roles), 2026-12-28; revised after the marketing-qa agent review",
+ "review_status": {
+  "en": "needs_native_review",
+  "ko": "needs_native_review",
+  "zh-CN": "needs_native_review",
+  "zh-TW": "needs_native_review",
+  "ja": "needs_native_review"
+ },
+ "audience": "incremental and build-optimizer players (hypothesis)",
+ "campaign_objective": "validate_message_with_testers",
+ "tone": "calm, precise, satisfying",
+ "approval_status": "not_requested",
+ "items": {
+  "tagline": {
+   "features": [
+    "auto_fire",
+    "upgrades"
+   ],
+   "text": {
+    "en": "Grow your laser.",
+    "ko": "내 레이저를 키워라",
+    "zh-CN": "养成你的激光",
+    "zh-TW": "養成你的雷射",
+    "ja": "レーザーを育てよう"
+   }
+  },
+  "one_line_pitch": {
+   "features": [
+    "auto_fire",
+    "upgrades"
+   ],
+   "text": {
+    "en": "An idle game where one laser fires on its own and you decide what to upgrade next.",
+    "ko": "레이저 하나가 알아서 쏘고, 다음에 무엇을 올릴지는 당신이 정하는 방치형 게임.",
+    "zh-CN": "一门激光炮自动开火、下一步升级什么由你决定的放置游戏。",
+    "zh-TW": "一門雷射砲自動開火、下一步升級什麼由你決定的放置遊戲。",
+    "ja": "1本のレーザーは自動で撃ち、次に何を強化するかはあなたが決める放置ゲーム。"
+   }
+  },
+  "elevator_pitch": {
+   "features": [
+    "auto_fire",
+    "upgrades",
+    "boss",
+    "boss_drops",
+    "parts"
+   ],
+   "text": {
+    "en": "Your laser fires on its own. You decide which of six upgrades to buy next and push to a timed boss every 10th stage, where a win can drop a part you mount with one button.",
+    "ko": "레이저는 알아서 발사됩니다. 여섯 가지 업그레이드 중 다음에 살 것을 정하고, 10스테이지마다 나오는 시간제한 보스까지 밀어붙이세요. 보스를 잡으면 버튼 하나로 끼우는 부품이 나올 수 있습니다.",
+    "zh-CN": "激光会自动开火。从六种升级中决定下一步买什么，推进到每10关出现的限时首领。击败首领有机会掉落部件，按一个按钮即可装上。",
+    "zh-TW": "雷射會自動開火。從六種升級中決定下一步買什麼，推進到每10關出現的限時首領。擊敗首領有機會掉落零件，按一個按鈕即可裝上。",
+    "ja": "レーザーは自動で発射されます。6種類の強化から次に買うものを決めて、10ステージごとの時間制限ボスを目指しましょう。ボスを倒すと、ボタンひとつで装着できるパーツが落ちることがあります。"
+   }
+  },
+  "google_title": {
+   "features": [],
+   "text": {
+    "en": "Incremental Laser",
+    "ko": "인크리멘탈 레이저",
+    "zh-CN": "增量激光",
+    "zh-TW": "增量雷射",
+    "ja": "インクリメンタルレーザー"
+   }
+  },
+  "google_short": {
+   "features": [
+    "upgrades",
+    "boss",
+    "parts",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "Upgrade one laser, beat timed bosses and mount the parts they drop.",
+    "ko": "레이저를 업그레이드하고 시간제한 보스를 잡아 떨어진 부품을 장착하세요.",
+    "zh-CN": "升级激光，在限时内击败首领，装上掉落的部件。",
+    "zh-TW": "升級雷射，在時限內擊敗首領，裝上掉落的零件。",
+    "ja": "レーザーを強化し、時間制限ボスを倒して、落ちたパーツを装着しよう。"
+   }
+  },
+  "google_full": {
+   "features": [
+    "auto_fire",
+    "tap_income",
+    "upgrades",
+    "drone_income",
+    "parts",
+    "synergy",
+    "wider_beam",
+    "boss",
+    "boss_drops",
+    "crit",
+    "prestige",
+    "offline"
+   ],
+   "text": {
+    "en": "Your laser fires by itself. You make it stronger.\n\nTAP AND UPGRADE\nThe laser starts firing on its own. Tap for extra money, then choose between Laser Power, Pulse Rate, Focus Lens, Core Overdrive, Salvage Drone and Tap Value.\n\nBOSS STAGES\nEvery 10th stage is a boss with a 30 second limit. A boss win can drop a lens or a coil.\n\nDROPPED PARTS\nPress Mount part to fit a spare into an empty socket. Red Lens adds damage, Split Lens adds a beam and makes the laser wider, Fast Coil raises the fire rate. Two Red Lenses activate the Inferno synergy.\n\nKEEP GROWING\nThe Salvage Drone adds income over time. Offline income is 50% for up to 8 hours. Prestige restarts stages and upgrades for a permanent power bonus; mounted parts stay.\n\nIn-game text is English.",
+    "ko": "레이저는 알아서 쏩니다. 당신은 더 강하게 만드세요.\n\n탭하고 업그레이드\n레이저는 처음부터 알아서 쏩니다. 탭으로 돈을 더 벌고, Laser Power(레이저 파워), Pulse Rate(발사 속도), Focus Lens(집속 렌즈), Core Overdrive(코어 오버드라이브), Salvage Drone(수거 드론), Tap Value(탭 수입) 중에서 골라 키웁니다.\n\n보스 스테이지\n10스테이지마다 제한 시간 30초의 보스가 나옵니다. 보스를 잡으면 렌즈나 코일이 나올 수 있습니다.\n\n떨어진 부품\nMount part 버튼을 누르면 남는 부품이 빈 소켓에 끼워집니다. Red Lens(레드 렌즈)는 공격력을 올리고, Split Lens(스플릿 렌즈)는 빔을 하나 더해 레이저를 굵게 만들며, Fast Coil(고속 코일)은 발사 속도를 올립니다. Red Lens 2개를 끼우면 Inferno(인페르노) 시너지가 켜집니다.\n\n계속 성장\n수거 드론은 시간이 지날수록 수입을 더해 줍니다. 오프라인 수입은 50%이며 최대 8시간까지 쌓입니다. 프레스티지를 하면 스테이지와 업그레이드가 처음으로 돌아가는 대신 영구 파워 보너스를 받고, 장착한 부품은 남습니다.\n\n게임 내 텍스트는 영어입니다.",
+    "zh-CN": "激光自动开火，你负责让它变强。\n\n点击与升级\n激光一开始就自动开火。点击可以多赚钱，然后在 Laser Power（激光威力）、Pulse Rate（射速）、Focus Lens（聚焦透镜）、Core Overdrive（核心过载）、Salvage Drone（回收无人机）、Tap Value（点击收益）中选择升级。\n\n首领关卡\n每10关出现一个限时30秒的首领。击败首领有机会掉落透镜或线圈。\n\n掉落部件\n按下 Mount part 按钮，备用部件就会装进空插槽。Red Lens（红色透镜）提高伤害，Split Lens（分光透镜）增加一束光、让激光变粗，Fast Coil（高速线圈）提高射速。装上2个 Red Lens 会触发 Inferno（烈焰）协同。\n\n持续成长\n回收无人机会持续带来收入。离线收益为50%，最长累积8小时。转生会重置关卡和升级，换取永久威力加成，已装的部件保留。\n\n游戏内文字为英文。",
+    "zh-TW": "雷射自動開火，你負責讓它變強。\n\n點擊與升級\n雷射一開始就自動開火。點擊可以多賺錢，然後在 Laser Power（雷射威力）、Pulse Rate（射速）、Focus Lens（聚焦透鏡）、Core Overdrive（核心超載）、Salvage Drone（回收無人機）、Tap Value（點擊收益）中選擇升級。\n\n首領關卡\n每10關出現一個限時30秒的首領。擊敗首領有機會掉落透鏡或線圈。\n\n掉落零件\n按下 Mount part 按鈕，備用零件就會裝進空插槽。Red Lens（紅色透鏡）提高傷害，Split Lens（分光透鏡）增加一束光、讓雷射變粗，Fast Coil（高速線圈）提高射速。裝上2個 Red Lens 會觸發 Inferno（烈焰）協同。\n\n持續成長\n回收無人機會持續帶來收入。離線收益為50%，最長累積8小時。轉生會重置關卡和升級，換取永久威力加成，已裝的零件保留。\n\n遊戲內文字為英文。",
+    "ja": "レーザーは自動で撃ちます。あなたは強くするだけ。\n\nタップして強化\nレーザーは最初から自動で撃ちます。タップで追加の資金を稼ぎ、Laser Power（レーザー出力）、Pulse Rate（発射速度）、Focus Lens（フォーカスレンズ）、Core Overdrive（コアオーバードライブ）、Salvage Drone（回収ドローン）、Tap Value（タップ収入）から選んで強化します。\n\nボスステージ\n10ステージごとに制限時間30秒のボスが登場します。倒すとレンズやコイルが落ちることがあります。\n\n落ちたパーツ\nMount part ボタンを押すと、予備のパーツが空きソケットに入ります。Red Lens（レッドレンズ）は攻撃力を上げ、Split Lens（スプリットレンズ）はビームを1本増やしてレーザーを太くし、Fast Coil（高速コイル）は発射速度を上げます。Red Lensを2個装着するとInferno（インフェルノ）シナジーが発動します。\n\n成長は続く\n回収ドローンは時間とともに収入を増やします。オフライン収入は50%で、最大8時間分たまります。プレステージするとステージと強化は最初に戻り、永続の出力ボーナスを得ます。装着したパーツは残ります。\n\nゲーム内の文字は英語です。"
+   }
+  },
+  "apple_name": {
+   "features": [],
+   "text": {
+    "en": "Incremental Laser",
+    "ko": "인크리멘탈 레이저",
+    "zh-CN": "增量激光",
+    "zh-TW": "增量雷射",
+    "ja": "インクリメンタルレーザー"
+   }
+  },
+  "apple_subtitle": {
+   "features": [
+    "auto_fire",
+    "boss"
+   ],
+   "text": {
+    "en": "Idle laser, timed bosses",
+    "ko": "자동 레이저와 시간제한 보스",
+    "zh-CN": "自动激光与限时首领",
+    "zh-TW": "自動雷射與限時首領",
+    "ja": "自動レーザーと時間制限ボス"
+   }
+  },
+  "apple_keywords": {
+   "features": [
+    "parts",
+    "upgrades",
+    "offline",
+    "boss"
+   ],
+   "text": {
+    "en": "idle,incremental,laser,upgrade,parts,boss,offline,lens,clicker",
+    "ko": "방치형,인크리멘탈,레이저,업그레이드,부품,보스,오프라인,렌즈,키우기",
+    "zh-CN": "放置,增量,激光,升级,部件,首领,离线,透镜,挂机",
+    "zh-TW": "放置,增量,雷射,升級,零件,首領,離線,透鏡,掛機",
+    "ja": "放置,インクリメンタル,レーザー,強化,パーツ,ボス,オフライン,レンズ"
+   }
+  },
+  "steam_short": {
+   "features": [
+    "auto_fire",
+    "upgrades",
+    "parts",
+    "boss",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "An idle game about one laser. It fires on its own; you choose its upgrades, mount dropped parts with one button and race the clock against a boss every 10th stage.",
+    "ko": "레이저 하나를 키우는 방치형 게임. 발사는 자동이고 업그레이드는 당신이 고릅니다. 떨어진 부품은 버튼 하나로 끼우고, 10스테이지마다 나오는 보스는 제한 시간 안에 잡아야 합니다.",
+    "zh-CN": "围绕一门激光炮的放置游戏。开火全自动，升级由你决定，掉落的部件一键装上，每10关的首领需要在限时内击败。",
+    "zh-TW": "圍繞一門雷射砲的放置遊戲。開火全自動，升級由你決定，掉落的零件一鍵裝上，每10關的首領需要在時限內擊敗。",
+    "ja": "1本のレーザーを育てる放置ゲーム。発射は自動、強化はあなた次第。落ちたパーツはボタンひとつで装着し、10ステージごとのボスは制限時間内に倒しましょう。"
+   }
+  },
+  "steam_about": {
+   "features": [
+    "auto_fire",
+    "upgrades",
+    "parts",
+    "synergy",
+    "wider_beam",
+    "boss",
+    "boss_drops",
+    "prestige",
+    "offline"
+   ],
+   "text": {
+    "en": "One emitter, one beam, one more upgrade.\n\n• The laser fires automatically\n• Upgrades for damage, fire rate, critical hits and income\n• Lenses and coils dropped by bosses, mounted with one button\n• Two Red Lenses activate the Inferno synergy\n• A boss every 10th stage, 30 seconds to beat it\n• Prestige, and offline income for up to 8 hours",
+    "ko": "포대 하나, 빔 하나, 그리고 업그레이드 하나 더.\n\n• 레이저는 자동으로 발사\n• 공격력, 발사 속도, 치명타, 수입 업그레이드\n• 보스가 떨어뜨린 렌즈와 코일을 버튼 하나로 장착\n• Red Lens 2개로 Inferno(인페르노) 시너지\n• 10스테이지마다 보스, 제한 시간 30초\n• 프레스티지와 최대 8시간 오프라인 수입",
+    "zh-CN": "一座炮台，一束光，再升一级。\n\n• 激光自动开火\n• 伤害、射速、暴击与收入升级\n• 首领掉落的透镜和线圈，一键装上\n• 2个 Red Lens 触发 Inferno（烈焰）协同\n• 每10关一个首领，限时30秒\n• 转生与最长8小时离线收益",
+    "zh-TW": "一座砲台，一束光，再升一級。\n\n• 雷射自動開火\n• 傷害、射速、爆擊與收入升級\n• 首領掉落的透鏡和線圈，一鍵裝上\n• 2個 Red Lens 觸發 Inferno（烈焰）協同\n• 每10關一個首領，限時30秒\n• 轉生與最長8小時離線收益",
+    "ja": "砲台はひとつ、ビームは1本、強化はもう一段。\n\n• レーザーは自動で発射\n• 攻撃力、発射速度、クリティカル、収入の強化\n• ボスが落としたレンズとコイルをボタンひとつで装着\n• Red Lens 2個でInferno（インフェルノ）シナジー\n• 10ステージごとにボス、制限時間30秒\n• プレステージと最大8時間のオフライン収入"
+   }
+  },
+  "ad_copy_power": {
+   "features": [
+    "upgrades",
+    "auto_fire"
+   ],
+   "text": {
+    "en": "The laser fires. You decide what grows.",
+    "ko": "발사는 자동. 무엇을 키울지는 당신이.",
+    "zh-CN": "开火交给激光，成长交给你。",
+    "zh-TW": "開火交給雷射，成長交給你。",
+    "ja": "撃つのはレーザー、育てるのはあなた。"
+   }
+  },
+  "ad_copy_parts": {
+   "features": [
+    "boss_drops",
+    "parts"
+   ],
+   "text": {
+    "en": "Beat a boss. Mount what it drops.",
+    "ko": "보스를 잡고, 떨어진 부품을 끼우세요.",
+    "zh-CN": "击败首领，装上它掉落的部件。",
+    "zh-TW": "擊敗首領，裝上它掉落的零件。",
+    "ja": "ボスを倒して、落ちたパーツを装着。"
+   }
+  },
+  "ad_copy_boss": {
+   "features": [
+    "boss",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "30 seconds. One boss. Is your beam ready?",
+    "ko": "30초. 보스 하나. 당신의 빔은 준비됐나요?",
+    "zh-CN": "30秒，一个首领，你的光束够强吗？",
+    "zh-TW": "30秒，一個首領，你的光束夠強嗎？",
+    "ja": "30秒、ボス1体。そのビームで足りる？"
+   }
+  },
+  "video_caption": {
+   "features": [
+    "upgrades",
+    "auto_fire"
+   ],
+   "text": {
+    "en": "From the first pulse to stage 10 and beyond #idlegame #incremental",
+    "ko": "첫 발부터 10스테이지 너머까지 #방치형게임 #인크리멘탈",
+    "zh-CN": "从第一发到第10关之后 #放置游戏 #增量游戏",
+    "zh-TW": "從第一發到第10關之後 #放置遊戲 #增量遊戲",
+    "ja": "最初の1発から10ステージの先へ #放置ゲーム"
+   }
+  },
+  "social_post": {
+   "features": [
+    "auto_fire",
+    "boss",
+    "boss_drops",
+    "parts"
+   ],
+   "text": {
+    "en": "Prototype footage: the laser fires on its own, every 10th stage is a timed boss, and bosses can drop parts you mount. What would you upgrade first?",
+    "ko": "프로토타입 영상입니다. 레이저는 알아서 쏘고, 10스테이지마다 시간제한 보스가 나오며, 보스가 떨어뜨린 부품을 끼울 수 있습니다. 여러분은 무엇부터 올리시겠어요?",
+    "zh-CN": "原型实机画面：激光自动开火，每10关有一个限时首领，首领可能掉落可装配的部件。你会先升级什么？",
+    "zh-TW": "原型實機畫面：雷射自動開火，每10關有一個限時首領，首領可能掉落可裝配的零件。你會先升級什麼？",
+    "ja": "プロトタイプの映像です。レーザーは自動で撃ち、10ステージごとに時間制限ボスが登場し、ボスが落としたパーツを装着できます。最初に何を強化しますか？"
+   }
+  },
+  "developer_update": {
+   "features": [
+    "upgrades",
+    "parts",
+    "boss",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "Dev update: upgrades, timed boss stages and parts dropped by bosses are in the current prototype. Visuals are still placeholders.",
+    "ko": "개발 소식: 현재 프로토타입에는 업그레이드, 시간제한 보스 스테이지, 보스가 떨어뜨리는 부품이 있습니다. 그래픽은 아직 임시입니다.",
+    "zh-CN": "开发进度：当前原型已包含升级、限时首领关卡和首领掉落的部件，画面仍为临时素材。",
+    "zh-TW": "開發進度：目前原型已包含升級、限時首領關卡和首領掉落的零件，畫面仍為暫代素材。",
+    "ja": "開発状況：現在のプロトタイプには強化、時間制限ボスステージ、ボスが落とすパーツがあります。見た目はまだ仮素材です。"
+   }
+  },
+  "cta": {
+   "features": [],
+   "text": {
+    "en": "Follow development",
+    "ko": "개발 소식 받아보기",
+    "zh-CN": "关注开发进度",
+    "zh-TW": "追蹤開發進度",
+    "ja": "開発状況をフォロー"
+   }
+  },
+  "language_notice": {
+   "features": [],
+   "text": {
+    "en": "In-game text: English.",
+    "ko": "게임 내 텍스트: 영어",
+    "zh-CN": "游戏内文字：英文",
+    "zh-TW": "遊戲內文字：英文",
+    "ja": "ゲーム内テキスト：英語"
+   }
+  },
+  "shot_core": {
+   "features": [
+    "auto_fire",
+    "tap_income"
+   ],
+   "text": {
+    "en": "The laser fires on its own. Tap for more.",
+    "ko": "레이저는 자동 발사, 탭하면 추가 수입",
+    "zh-CN": "激光自动开火，点击多赚钱",
+    "zh-TW": "雷射自動開火，點擊多賺錢",
+    "ja": "レーザーは自動発射、タップで収入アップ"
+   }
+  },
+  "shot_upgrade": {
+   "features": [
+    "upgrades"
+   ],
+   "text": {
+    "en": "Choose what grows next",
+    "ko": "다음에 키울 것을 고르세요",
+    "zh-CN": "决定下一步升级什么",
+    "zh-TW": "決定下一步升級什麼",
+    "ja": "次に伸ばすものを選ぼう"
+   }
+  },
+  "shot_parts": {
+   "features": [
+    "parts",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "Mount the parts bosses drop",
+    "ko": "보스가 떨어뜨린 부품을 장착",
+    "zh-CN": "装上首领掉落的部件",
+    "zh-TW": "裝上首領掉落的零件",
+    "ja": "ボスが落としたパーツを装着"
+   }
+  },
+  "shot_boss": {
+   "features": [
+    "boss",
+    "boss_drops"
+   ],
+   "text": {
+    "en": "A boss every 10th stage",
+    "ko": "10스테이지마다 보스",
+    "zh-CN": "每10关一个首领",
+    "zh-TW": "每10關一個首領",
+    "ja": "10ステージごとにボス"
+   }
+  },
+  "shot_idle": {
+   "features": [
+    "drone_income",
+    "offline"
+   ],
+   "text": {
+    "en": "Income keeps coming in",
+    "ko": "수입은 계속 쌓입니다",
+    "zh-CN": "收入持续到账",
+    "zh-TW": "收入持續入帳",
+    "ja": "収入はたまり続ける"
+   }
+  },
+  "hook_growth": {
+   "features": [
+    "upgrades"
+   ],
+   "text": {
+    "en": "Watch the numbers climb",
+    "ko": "숫자가 올라가는 걸 보세요",
+    "zh-CN": "看着数字往上涨",
+    "zh-TW": "看著數字往上漲",
+    "ja": "数字が伸びていく"
+   }
+  },
+  "hook_build": {
+   "features": [
+    "auto_fire",
+    "upgrades"
+   ],
+   "text": {
+    "en": "One laser. Keep growing it.",
+    "ko": "레이저 하나를 끝까지 키워라",
+    "zh-CN": "一门激光，越养越强",
+    "zh-TW": "一門雷射，越養越強",
+    "ja": "レーザー1本を育て続けろ"
+   }
+  },
+  "hook_boss": {
+   "features": [
+    "boss"
+   ],
+   "text": {
+    "en": "Can you reach the boss?",
+    "ko": "보스까지 갈 수 있을까?",
+    "zh-CN": "你能打到首领吗？",
+    "zh-TW": "你能打到首領嗎？",
+    "ja": "ボスまで行ける？"
+   }
+  },
+  "thumb_power": {
+   "features": [
+    "upgrades"
+   ],
+   "text": {
+    "en": "GROW ONE LASER",
+    "ko": "레이저 하나 키우기",
+    "zh-CN": "养成一门激光炮",
+    "zh-TW": "養成一門雷射砲",
+    "ja": "1本のレーザーを育てる"
+   }
+  },
+  "thumb_challenge": {
+   "features": [
+    "boss"
+   ],
+   "text": {
+    "en": "BOSS: 30 SECONDS",
+    "ko": "보스 제한 30초",
+    "zh-CN": "首领限时30秒",
+    "zh-TW": "首領限時30秒",
+    "ja": "ボス制限30秒"
+   }
+  },
+  "thumb_transformation": {
+   "features": [
+    "upgrades"
+   ],
+   "text": {
+    "en": "STAGE 1 → LATER",
+    "ko": "1스테이지 → 그 이후",
+    "zh-CN": "第1关 → 后期",
+    "zh-TW": "第1關 → 後期",
+    "ja": "ステージ1 → その先"
+   }
+  },
+  "thumb_gameplay": {
+   "features": [
+    "auto_fire",
+    "upgrades"
+   ],
+   "text": {
+    "en": "Idle laser upgrades",
+    "ko": "방치형 레이저 업그레이드",
+    "zh-CN": "放置激光升级",
+    "zh-TW": "放置雷射升級",
+    "ja": "放置レーザー強化"
+   }
+  },
+  "end_card": {
+   "features": [],
+   "text": {
+    "en": "Prototype in development",
+    "ko": "개발 중인 프로토타입",
+    "zh-CN": "开发中的原型",
+    "zh-TW": "開發中的原型",
+    "ja": "開発中のプロトタイプ"
+   }
+  },
+  "disclaimer": {
+   "features": [],
+   "text": {
+    "en": "Prototype gameplay footage",
+    "ko": "프로토타입 플레이 화면",
+    "zh-CN": "原型实机画面",
+    "zh-TW": "原型實機畫面",
+    "ja": "プロトタイプのプレイ画面"
+   }
+  },
+  "shot_drop": {
+   "features": [
+    "boss_drops"
+   ],
+   "text": {
+    "en": "Boss wins can drop new parts",
+    "ko": "보스를 잡으면 새 부품이 나올 수도",
+    "zh-CN": "击败首领有机会掉落部件",
+    "zh-TW": "擊敗首領有機會掉落零件",
+    "ja": "ボス撃破でパーツが落ちることも"
+   }
+  }
+ }
+}

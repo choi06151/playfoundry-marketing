@@ -1,0 +1,293 @@
+{
+ "play_area": [
+  0,
+  0,
+  0.66,
+  1
+ ],
+ "stills": {
+  "early": {
+   "capture": "laser_progression_001",
+   "t": 4.4
+  },
+  "upgrade": {
+   "capture": "laser_progression_001",
+   "t": 162.53
+  },
+  "boss": {
+   "capture": "laser_progression_001",
+   "t": 98.2
+  },
+  "drop": {
+   "capture": "laser_progression_001",
+   "t": 103.5
+  },
+  "beam": {
+   "capture": "laser_progression_001",
+   "t": 205.1
+  },
+  "growth": {
+   "capture": "laser_progression_001",
+   "t": 205.1
+  },
+  "late": {
+   "capture": "laser_parts_002",
+   "t": 410.13
+  }
+ },
+ "image_specs": [
+  "steam.header_capsule",
+  "steam.small_capsule",
+  "steam.main_capsule",
+  "steam.vertical_capsule",
+  "steam.library_capsule",
+  "steam.library_hero",
+  "steam.library_logo",
+  "google_play.app_icon",
+  "google_play.feature_graphic",
+  "app_store.app_icon",
+  "itch.cover_image",
+  "youtube.thumbnail"
+ ],
+ "store_screenshots": [
+  {
+   "spec_id": "google_play.phone_screenshot_landscape",
+   "languages": [
+    "en",
+    "ko",
+    "zh-CN",
+    "ja"
+   ],
+   "shots": [
+    {
+     "still": "beam",
+     "caption": "shot_core"
+    },
+    {
+     "still": "upgrade",
+     "caption": "shot_upgrade",
+     "full_screen": true
+    },
+    {
+     "still": "boss",
+     "caption": "shot_boss"
+    },
+    {
+     "still": "drop",
+     "caption": "shot_drop"
+    },
+    {
+     "still": "late",
+     "caption": "shot_idle"
+    }
+   ]
+  },
+  {
+   "spec_id": "google_play.phone_screenshot_portrait",
+   "languages": [
+    "en",
+    "ko"
+   ],
+   "shots": [
+    {
+     "still": "beam",
+     "caption": "shot_core"
+    },
+    {
+     "still": "upgrade",
+     "caption": "shot_upgrade",
+     "full_screen": true
+    },
+    {
+     "still": "boss",
+     "caption": "shot_boss"
+    },
+    {
+     "still": "drop",
+     "caption": "shot_drop"
+    },
+    {
+     "still": "late",
+     "caption": "shot_idle"
+    }
+   ]
+  },
+  {
+   "spec_id": "app_store.iphone_screenshot_medium",
+   "languages": [
+    "en"
+   ],
+   "shots": [
+    {
+     "still": "beam",
+     "caption": "shot_core"
+    },
+    {
+     "still": "upgrade",
+     "caption": "shot_upgrade",
+     "full_screen": true
+    },
+    {
+     "still": "boss",
+     "caption": "shot_boss"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "path": "C:/PlayFoundry/AI 오디오 파이프라인/Output/laser_incremental/Engine/Music/music_incremental.wav",
+  "volume": 0.9,
+  "license": "studio-original (AI Audio Studio, laser_incremental); not yet approved by a person"
+ },
+ "gifs": [
+  {
+   "name": "laser_gameplay",
+   "capture": "laser_progression_001",
+   "start": 203.0,
+   "duration": 5,
+   "crop": [
+    0,
+    0,
+    0.66,
+    1
+   ]
+  }
+ ],
+ "evaluation": {
+  "assessed_by": "Claude (agent) looking at the rendered files; no player data",
+  "assets": {
+   "thumb_gameplay": {
+    "game_identity": [
+     5,
+     "an unaltered frame of the game"
+    ],
+    "core_mechanic": [
+     4,
+     "upgrade panel and beam both visible"
+    ],
+    "differentiation": [
+     2,
+     "reads as any incremental game"
+    ],
+    "audience_fit": [
+     3,
+     "an idle player recognises the genre"
+    ],
+    "brand_consistency": [
+     3,
+     "game UI only; little brand presence"
+    ]
+   },
+   "thumb_challenge": {
+    "game_identity": [
+     3,
+     "cyan beam, grey emitter and enemy colours match the game; the glow and sparks are not in the build"
+    ],
+    "core_mechanic": [
+     3,
+     "states the boss time limit; upgrades absent"
+    ],
+    "differentiation": [
+     3,
+     "a timed boss is clear, common in the genre"
+    ],
+    "audience_fit": [
+     3,
+     "players who like a timed test"
+    ],
+    "brand_consistency": [
+     4,
+     "brand colours and type"
+    ]
+   },
+   "thumb_power": {
+    "game_identity": [
+     3,
+     "cyan beam, grey emitter and enemy colours match the game; the glow and sparks are not in the build"
+    ],
+    "core_mechanic": [
+     3,
+     "one beam on one target; upgrades and idle play absent"
+    ],
+    "differentiation": [
+     2,
+     "a laser hitting a ball; nothing about parts"
+    ],
+    "audience_fit": [
+     3,
+     "says one laser grows"
+    ],
+    "brand_consistency": [
+     4,
+     "brand colours and type"
+    ]
+   },
+   "thumb_progression": {
+    "game_identity": [
+     5,
+     "two unaltered frames"
+    ],
+    "core_mechanic": [
+     2,
+     "the halves look alike; only numbers differ"
+    ],
+    "differentiation": [
+     1,
+     "shows no visible growth"
+    ],
+    "audience_fit": [
+     2,
+     "little reason to care"
+    ],
+    "brand_consistency": [
+     3,
+     "one divider and title"
+    ]
+   },
+   "keyart_landscape": {
+    "game_identity": [
+     3,
+     "cyan beam, grey emitter and enemy colours match the game; the glow and sparks are not in the build"
+    ],
+    "core_mechanic": [
+     2,
+     "a beam hit only"
+    ],
+    "differentiation": [
+     2,
+     "nothing about parts or idle play"
+    ],
+    "audience_fit": [
+     3,
+     "tagline says build"
+    ],
+    "brand_consistency": [
+     5,
+     "logo, colours and tagline"
+    ]
+   },
+   "keyart_square": {
+    "game_identity": [
+     3,
+     "cyan beam, grey emitter and enemy colours match the game; the glow and sparks are not in the build"
+    ],
+    "core_mechanic": [
+     2,
+     "a beam hit only"
+    ],
+    "differentiation": [
+     2,
+     "nothing about parts or idle play"
+    ],
+    "audience_fit": [
+     3,
+     "tagline says build"
+    ],
+    "brand_consistency": [
+     5,
+     "logo, colours and tagline"
+    ]
+   }
+  }
+ }
+}

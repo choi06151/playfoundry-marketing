@@ -1,0 +1,682 @@
+{
+ "capture_id": "laser_progression_001",
+ "project_id": "modular_laser_idle",
+ "web_build": "C:/PlayFoundry/게임 개발 파이프라인/Output/kit_incremental/webgl",
+ "duration_seconds": 210,
+ "viewport": [
+  1920,
+  1080
+ ],
+ "scale": 1.0,
+ "target_fps": 30,
+ "every_nth_frame": 2,
+ "hud_mode": "normal",
+ "actions": [
+  {
+   "action": "screenshot",
+   "name": "start",
+   "t": 0.5
+  },
+  {
+   "action": "click",
+   "x": 750,
+   "y": 750,
+   "every": 0.2,
+   "from": 1,
+   "to": 209
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 48,
+   "t": 6.0
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 48,
+   "t": 6.4
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 8.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 10.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 13.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 15.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 18.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 21.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 23.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 24.9,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 26.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 28.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 31.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 34.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 36.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 39.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 41.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 43.1,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 44.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 47.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 49.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 52.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 54.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 57.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 60.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 61.3,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 62.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 65.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 67.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 70.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 73.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 75.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 78.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 79.5,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 80.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 83.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 86.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 88.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 91.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 93.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 96.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 97.7,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 99.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 101.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 104.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 106.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 109.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 112.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 114.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 115.9,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 117.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 119.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 122.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 125.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 127.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 130.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 132.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 134.1,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 135.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 138.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 140.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 143.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 145.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 148.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 151.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 152.3,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 153.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 156.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 158.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 161.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 164.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 166.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 169.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 170.5,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 171.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 174.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 177.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 179.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 451,
+   "t": 182.2,
+   "label": "buy_core"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 184.8,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 187.4,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 188.7,
+   "label": "mount_part"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 190.0,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 556,
+   "t": 192.6,
+   "label": "buy_drone"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 195.2,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 241,
+   "t": 197.8,
+   "label": "buy_rate"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 200.4,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 346,
+   "t": 203.0,
+   "label": "buy_crit"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 136,
+   "t": 205.6,
+   "label": "buy_power"
+  },
+  {
+   "action": "click",
+   "x": 1620,
+   "y": 754,
+   "t": 206.9,
+   "label": "mount_part"
+  },
+  {
+   "action": "screenshot",
+   "name": "early",
+   "t": 12
+  },
+  {
+   "action": "screenshot",
+   "name": "mid",
+   "t": 60
+  },
+  {
+   "action": "screenshot",
+   "name": "growth",
+   "t": 105
+  },
+  {
+   "action": "screenshot",
+   "name": "late",
+   "t": 160
+  },
+  {
+   "action": "screenshot",
+   "name": "final",
+   "t": 207
+  }
+ ]
+}

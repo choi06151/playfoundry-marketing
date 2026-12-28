@@ -1,0 +1,488 @@
+{
+ "project_id": "modular_laser_idle",
+ "assessed_by": "Claude (strategist role), 2026-12-28. Ratings are judgement, not market response.",
+ "usp": "One laser that fires on its own, six upgrade tracks to grow it, and a 30 second boss every 10th stage.",
+ "jobs_to_be_done": [
+  {
+   "when": "I have a few spare minutes",
+   "want": "to make one number and one weapon visibly stronger",
+   "so_that": "I feel progress without demanding input"
+  },
+  {
+   "when": "I enjoy optimizing",
+   "want": "to decide where the next money goes",
+   "so_that": "the progress feels like my decision"
+  }
+ ],
+ "feature_benefit_map": [
+  {
+   "feature": "parts",
+   "player_value": "Boss wins can make my laser stronger",
+   "message": "Bosses drop parts"
+  },
+  {
+   "feature": "upgrades",
+   "player_value": "I always have a next goal",
+   "message": "Choose what grows next"
+  },
+  {
+   "feature": "boss",
+   "player_value": "A clear test of my build",
+   "message": "30 seconds, one boss"
+  },
+  {
+   "feature": "auto_fire",
+   "player_value": "Progress continues while I watch",
+   "message": "The laser does the rest"
+  }
+ ],
+ "positioning_candidates": [
+  {
+   "id": "build_your_beam",
+   "message": "One laser, your build",
+   "concept": "customization",
+   "features": [
+    "parts",
+    "synergy",
+    "upgrades"
+   ],
+   "ratings": {
+    "truth": 2,
+    "difference": 3,
+    "clarity": 4,
+    "visual": 2,
+    "audience_fit": 4,
+    "distinct_from_competitors": 3
+   },
+   "reason": "Rejected after the marketing-qa review: the player cannot choose parts; one button mounts the first that fits. Revisit when a parts screen exists."
+  },
+  {
+   "id": "idle_power",
+   "message": "The laser fires. You decide what grows.",
+   "concept": "power_fantasy",
+   "features": [
+    "auto_fire",
+    "upgrades",
+    "offline"
+   ],
+   "ratings": {
+    "truth": 5,
+    "difference": 1,
+    "clarity": 5,
+    "visual": 2,
+    "audience_fit": 3,
+    "distinct_from_competitors": 1
+   },
+   "reason": "Accurate: auto fire plus a choice among six upgrades. Many idle games can say it."
+  },
+  {
+   "id": "boss_clock",
+   "message": "30 seconds to beat the boss",
+   "concept": "challenge",
+   "features": [
+    "boss",
+    "boss_drops"
+   ],
+   "ratings": {
+    "truth": 5,
+    "difference": 2,
+    "clarity": 5,
+    "visual": 3,
+    "audience_fit": 3,
+    "distinct_from_competitors": 2
+   },
+   "reason": "A concrete, filmable tension point."
+  },
+  {
+   "id": "watch_it_transform",
+   "message": "Watch your weapon transform",
+   "concept": "transformation",
+   "features": [
+    "weapon_evolution_art",
+    "wider_beam"
+   ],
+   "ratings": {
+    "truth": 2,
+    "difference": 4,
+    "clarity": 4,
+    "visual": 4,
+    "audience_fit": 4,
+    "distinct_from_competitors": 4
+   },
+   "reason": "Strong hook from the competitor gap list, but the game does not show it yet."
+  },
+  {
+   "id": "wipe_the_hordes",
+   "message": "Melt endless enemy hordes",
+   "concept": "satisfaction",
+   "features": [
+    "auto_fire"
+   ],
+   "ratings": {
+    "truth": 1,
+    "difference": 2,
+    "clarity": 5,
+    "visual": 5,
+    "audience_fit": 4,
+    "distinct_from_competitors": 2
+   },
+   "reason": "Requested campaign direction; the game has one enemy at a time."
+  }
+ ],
+ "personas": [
+  {
+   "id": "incremental_enthusiast",
+   "name": "Incremental Enthusiast",
+   "interests": [
+    "idle progression",
+    "prestige loops",
+    "numbers growing"
+   ],
+   "motivations": [
+    "long-term growth",
+    "optimization"
+   ],
+   "preferred_genres": [
+    "incremental",
+    "idle"
+   ],
+   "preferred_platforms": [
+    "android",
+    "ios",
+    "web"
+   ],
+   "purchasing_motivations": [
+    "remove ads once",
+    "no forced ads"
+   ],
+   "possible_objections": [
+    "shallow systems",
+    "forced or broken ads",
+    "lost saves"
+   ],
+   "marketing_channels": [
+    "reddit r/incremental_games",
+    "itch.io",
+    "TapTap"
+   ],
+   "preferred_creative_types": [
+    "gameplay footage with numbers",
+    "devlog"
+   ],
+   "evidence": [
+    "competitor review themes in competitors.json (The Tower, Unnamed Space Idle)"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "build_optimizer",
+   "name": "Build Optimizer",
+   "interests": [
+    "part combinations",
+    "synergies"
+   ],
+   "motivations": [
+    "finding strong builds"
+   ],
+   "preferred_genres": [
+    "gun builder",
+    "backpack battler",
+    "roguelite"
+   ],
+   "preferred_platforms": [
+    "android",
+    "pc"
+   ],
+   "purchasing_motivations": [
+    "build variety"
+   ],
+   "possible_objections": [
+    "one dominant build",
+    "unclear part effects",
+    "only five parts",
+    "parts cannot be chosen or removed yet"
+   ],
+   "marketing_channels": [
+    "YouTube Shorts",
+    "Discord"
+   ],
+   "preferred_creative_types": [
+    "before and after",
+    "part showcase"
+   ],
+   "evidence": [
+    "competitor review themes (Gundrobe, Weapon Master)"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "casual_idler",
+   "name": "Casual Idler",
+   "interests": [
+    "short sessions",
+    "offline income"
+   ],
+   "motivations": [
+    "relaxation"
+   ],
+   "preferred_genres": [
+    "idle",
+    "casual"
+   ],
+   "preferred_platforms": [
+    "android",
+    "ios"
+   ],
+   "purchasing_motivations": [
+    "convenience"
+   ],
+   "possible_objections": [
+    "plain visuals",
+    "slow early game"
+   ],
+   "marketing_channels": [
+    "TikTok",
+    "Douyin",
+    "YouTube Shorts"
+   ],
+   "preferred_creative_types": [
+    "satisfying short clips"
+   ],
+   "evidence": [],
+   "confidence": "low"
+  }
+ ],
+ "marketability": {
+  "one_sentence": {
+   "score": 2,
+   "evidence": "'An idle game where you upgrade one laser and mount parts' is one sentence."
+  },
+  "three_seconds": {
+   "score": 1,
+   "evidence": "Capture shows a circle, a block and a thin beam that flashes for about 0.06 s per pulse."
+  },
+  "screenshot_genre": {
+   "score": 1,
+   "evidence": "The upgrade panel reads as incremental; the laser is rarely visible in a still."
+  },
+  "strong_visual_moment": {
+   "score": 0,
+   "evidence": "No particles, explosions or death effect in the captured build."
+  },
+  "differentiated": {
+   "score": 1,
+   "evidence": "Socketed parts exist; competitors with part building show them visually."
+  },
+  "repeatable_content": {
+   "score": 1,
+   "evidence": "Upgrades, parts and bosses give devlog topics; footage looks alike across stages."
+  },
+  "visible_progression": {
+   "score": 0,
+   "evidence": "Stage 1 and stage 11 frames look the same apart from numbers."
+  },
+  "shareable_moment": {
+   "score": 1,
+   "evidence": "Timed boss attempts could be shared; no share feature."
+  }
+ },
+ "design_suggestions": [
+  {
+   "to": "ui-studio",
+   "suggestion": "Add a parts screen: choose, swap and remove parts, including the core.",
+   "why": "One button mounts the first fit; Heavy Core can never be mounted and a Split Lens can lock out the Inferno synergy."
+  },
+  {
+   "to": "design-studio",
+   "suggestion": "Show mounted parts on the emitter and let each lens colour or split the beam.",
+   "why": "Parts are the main difference and are invisible."
+  },
+  {
+   "to": "development-studio",
+   "suggestion": "Add hit, death and boss effects; keep the beam visible long enough to read.",
+   "why": "No strong frame exists for thumbnails or a 3 second hook."
+  },
+  {
+   "to": "development-studio",
+   "suggestion": "Emit a game event log (stage, boss kill, part drop, mount) in capture builds.",
+   "why": "Highlight detection would no longer guess from inputs."
+  },
+  {
+   "to": "development-studio",
+   "suggestion": "Make an Android build with a portrait layout before any mobile store work.",
+   "why": "Campaign platforms are mobile; only web and Windows builds exist."
+  }
+ ],
+ "channels": [
+  {
+   "channel": "itch.io devlog page",
+   "role": "first public feedback with a playable web build",
+   "markets": [
+    "US",
+    "KR"
+   ],
+   "cost": "free",
+   "needs_approval": true
+  },
+  {
+   "channel": "reddit r/incremental_games",
+   "role": "feedback from the core genre audience; follow the subreddit rules",
+   "markets": [
+    "US"
+   ],
+   "cost": "free",
+   "needs_approval": true
+  },
+  {
+   "channel": "YouTube Shorts",
+   "role": "message test with vertical clips",
+   "markets": [
+    "US",
+    "KR"
+   ],
+   "cost": "free",
+   "needs_approval": true
+  },
+  {
+   "channel": "TapTap",
+   "role": "Chinese test page later; publishing in mainland China needs a licence (ISBN) and a local publisher",
+   "markets": [
+    "CN"
+   ],
+   "cost": "free",
+   "needs_approval": true,
+   "status": "blocked_until_legal_check"
+  }
+ ],
+ "budget": {
+  "total_usd": 0,
+  "allocation": {},
+  "note": "No paid advertising while visuals are placeholders."
+ },
+ "launch_strategy": "Do not open a store page or buy traffic yet. Test the message with the playable web build, fix visuals and mobile layout, then re-capture and produce the store set.",
+ "campaigns": [
+  {
+   "campaign_id": "feedback_prototype",
+   "type": "Pre-announcement",
+   "objective": "Learn which of 'boss clock' or 'you decide what grows' players repeat back",
+   "target_market": [
+    "US",
+    "KR"
+   ],
+   "target_audience": [
+    "incremental_enthusiast",
+    "build_optimizer"
+   ],
+   "platforms": [
+    "itch",
+    "reddit",
+    "youtube_shorts"
+   ],
+   "start_offset_days": 0,
+   "duration_days": 21,
+   "budget_usd": 0,
+   "expected_metrics": null,
+   "content_plan": [
+    {
+     "day": 0,
+     "content": "itch.io page draft with real screenshots",
+     "asset": "store_screenshots",
+     "depends_on": [
+      "brand",
+      "copy"
+     ],
+     "languages": [
+      "en",
+      "ko"
+     ]
+    },
+    {
+     "day": 2,
+     "content": "Devlog 1: upgrades and boss drops",
+     "asset": "developer_update",
+     "depends_on": [
+      "copy"
+     ],
+     "languages": [
+      "en",
+      "ko"
+     ]
+    },
+    {
+     "day": 5,
+     "content": "Short A: keep growing one laser",
+     "asset": "short_build",
+     "depends_on": [
+      "capture",
+      "highlights"
+     ],
+     "languages": [
+      "en"
+     ]
+    },
+    {
+     "day": 9,
+     "content": "Short B: 30 second boss",
+     "asset": "short_boss",
+     "depends_on": [
+      "capture",
+      "highlights"
+     ],
+     "languages": [
+      "en"
+     ]
+    },
+    {
+     "day": 14,
+     "content": "Feedback summary and FAQ",
+     "asset": "community_post",
+     "depends_on": [],
+     "languages": [
+      "en",
+      "ko"
+     ]
+    }
+   ]
+  },
+  {
+   "campaign_id": "store_page_launch",
+   "type": "Store Page Launch",
+   "objective": "Open a mobile store listing",
+   "target_market": [
+    "US",
+    "KR"
+   ],
+   "target_audience": [
+    "incremental_enthusiast",
+    "casual_idler"
+   ],
+   "platforms": [
+    "google_play"
+   ],
+   "start_offset_days": 60,
+   "duration_days": 14,
+   "budget_usd": 0,
+   "expected_metrics": null,
+   "blocked_by": [
+    "no Android build",
+    "placeholder visuals",
+    "no QA release gate"
+   ],
+   "content_plan": [
+    {
+     "day": 0,
+     "content": "Store listing",
+     "asset": "store_page",
+     "depends_on": [
+      "android_build",
+      "qa_release_gate"
+     ],
+     "languages": [
+      "en",
+      "ko"
+     ]
+    }
+   ]
+  }
+ ]
+}

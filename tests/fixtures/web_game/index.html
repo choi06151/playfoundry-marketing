@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Test fixture - not a game</title>
+<style>html,body{margin:0;background:#101010}canvas{display:block}</style>
+<canvas id="c" width="640" height="360"></canvas>
+<script>
+// TEST FIXTURE for the capture pipeline. A square moves; a click flashes the screen and counts up.
+const c = document.getElementById('c'), g = c.getContext('2d');
+let t = 0, flash = 0, clicks = 0;
+c.addEventListener('mousedown', () => { flash = 12; clicks++; });
+(function loop() {
+  t++;
+  g.fillStyle = flash > 0 ? '#ffcc33' : '#101010'; g.fillRect(0, 0, 640, 360); flash--;
+  g.fillStyle = '#33aaff'; g.fillRect((t * 4) % 600, 160, 40, 40);
+  g.fillStyle = '#fff'; g.font = '24px sans-serif'; g.fillText('TEST FIXTURE  clicks ' + clicks, 20, 40);
+  requestAnimationFrame(loop);
+})();
+window.fixtureReady = true;
+</script>

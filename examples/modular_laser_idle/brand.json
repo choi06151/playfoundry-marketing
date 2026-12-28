@@ -1,0 +1,84 @@
+{
+ "project_id": "modular_laser_idle",
+ "title": "Incremental Laser",
+ "title_status": "working",
+ "colors": {
+  "background": "#10131A",
+  "primary": "#7CF0FC",
+  "secondary": "#E5734C",
+  "boss": "#BF40D9",
+  "turret": "#8FA3BF",
+  "text": "#FFFFFF",
+  "accent": "#FFD166"
+ },
+ "color_sources": {
+  "background": "game camera background",
+  "secondary": "game enemy colour",
+  "boss": "game boss colour",
+  "turret": "game turret colour",
+  "primary": "game laser colour, sampled from capture laser_parts_002",
+  "text": "white, as in the game HUD",
+  "accent": "promotional only (tagline, frames)"
+ },
+ "typography": {
+  "latin": "Bahnschrift Bold (Windows system font, rendered into images only)",
+  "ko": "Malgun Gothic Bold",
+  "zh-CN": "Microsoft YaHei Bold",
+  "zh-TW": "Microsoft JhengHei Bold",
+  "ja": "Yu Gothic Bold"
+ },
+ "logo": {
+  "style": "wordmark with a single beam underline",
+  "variants": [
+   "horizontal",
+   "stacked",
+   "white",
+   "dark"
+  ]
+ },
+ "background_style": "flat dark field with one soft light behind the enemy",
+ "lighting": "soft cyan glow on beam and impact; the game itself has no glow, so glow appears only in promotional illustrations",
+ "composition_rules": [
+  "one beam from the emitter to one enemy",
+  "the emitter is always the flat grey block",
+  "the name sits opposite the subject"
+ ],
+ "ui_presentation": "show the real HUD in gameplay captures; never redraw it",
+ "character_presentation": "the game has no characters",
+ "tone": "calm, precise, satisfying",
+ "voice_rules": [
+  "say what the player does",
+  "no superlatives",
+  "no urgency words",
+  "name parts exactly as the game does"
+ ],
+ "prohibited": [
+  "a laser in any colour other than the game's cyan",
+  "multiple enemies on screen",
+  "multiple separate beams",
+  "weapon art that is not in the game",
+  "explosions presented as gameplay"
+ ],
+ "localization_rules": [
+  "part and upgrade names stay as in the English UI, with a translation beside them when helpful",
+  "state that in-game text is English"
+ ],
+ "name_candidates": [
+  {
+   "name": "Incremental Laser",
+   "note": "current working title; describes the genre, hard to search and to protect"
+  },
+  {
+   "name": "Lens & Coil",
+   "note": "names the part system; weak while parts cannot be chosen"
+  },
+  {
+   "name": "Beamsmith",
+   "note": "suggests building a beam"
+  },
+  {
+   "name": "Pulse Foundry",
+   "note": "suggests crafting and pulses"
+  }
+ ]
+}

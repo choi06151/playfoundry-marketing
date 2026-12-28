@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0.0",
+  "collected_at": "2026-12-28",
+  "competitors": [
+    {
+      "name": "The Tower - Idle Tower Defense",
+      "platforms": ["Android", "iOS", "Windows"],
+      "release_date": "2021-11-02",
+      "genre": ["idle", "incremental", "tower defense"],
+      "core_mechanics": ["single central tower that fights enemy waves", "per-run and permanent upgrades", "research that continues while idle", "card collection", "ultimate weapons and live tournaments"],
+      "store_short_copy_summary": "Defend one tower against endless waves and keep upgrading it until a tiny turret becomes a galaxy-class fortress.",
+      "marketing_angles": ["power_fantasy", "transformation", "challenge"],
+      "observed_metrics": [
+        {"metric": "google_play_installs_bucket", "value": "5M+", "source_url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_rating", "value": 4.0, "source_url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_review_count", "value": "152K", "source_url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_chart_badge_us", "value": "#3 top grossing simulation", "source_url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating", "value": 4.23, "source_url": "https://itunes.apple.com/lookup?id=1575590830&country=us", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating_count", "value": 20640, "source_url": "https://itunes.apple.com/lookup?id=1575590830&country=us", "observed_at": "2026-12-28"},
+        {"metric": "app_store_kr_rating", "value": 3.87, "source_url": "https://itunes.apple.com/lookup?id=1575590830&country=kr", "observed_at": "2026-12-28"},
+        {"metric": "app_store_kr_rating_count", "value": 693, "source_url": "https://itunes.apple.com/lookup?id=1575590830&country=kr", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["relaxing and addictive long-term progression", "no forced ads noted by several reviewers", "depth that grows over time (KR)", "watching numbers grow"],
+        "complaints": ["optional reward ads that cannot be closed or give no reward (US and KR)", "very slow progression, especially early", "pay pressure and newcomers unable to catch up", "balance nerfs after players invested", "lost or reset progress and purchases"]
+      },
+      "price_model": "free to play with ads and in-app purchases (includes random items)",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower&hl=en&gl=US",
+        "https://itunes.apple.com/lookup?id=1575590830&country=us",
+        "https://itunes.apple.com/lookup?id=1575590830&country=kr",
+        "https://itunes.apple.com/us/rss/customerreviews/id=1575590830/sortby=mostrecent/json",
+        "https://itunes.apple.com/kr/rss/customerreviews/id=1575590830/sortby=mostrecent/json"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "Unnamed Space Idle",
+      "platforms": ["Android", "iOS", "Windows", "Linux"],
+      "release_date": "2023-07-27",
+      "genre": ["idle", "incremental", "sci-fi"],
+      "core_mechanics": ["ship loadout of weapons and defenses chosen to counter enemy types", "craftable modules that must be activated", "void shard slot combinations", "prestige unlocking new ships and weapons", "automated combat against alien ship waves"],
+      "store_short_copy_summary": "A long, unfolding sci-fi idle game where you outfit a ship, wipe out alien waves and keep unlocking new systems; store page stresses there are no ads.",
+      "marketing_angles": ["customization", "discovery", "challenge"],
+      "observed_metrics": [
+        {"metric": "google_play_installs_bucket", "value": "50K+", "source_url": "https://play.google.com/store/apps/details?id=com.jdogcorp.unnamedspaceidle&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_rating", "value": 4.9, "source_url": "https://play.google.com/store/apps/details?id=com.jdogcorp.unnamedspaceidle&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_review_count", "value": 953, "source_url": "https://play.google.com/store/apps/details?id=com.jdogcorp.unnamedspaceidle&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating", "value": 4.6, "source_url": "https://itunes.apple.com/lookup?id=6483933995&country=us", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating_count", "value": 314, "source_url": "https://itunes.apple.com/lookup?id=6483933995&country=us", "observed_at": "2026-12-28"},
+        {"metric": "steam_english_reviews_positive", "value": "92% of 3,114", "source_url": "https://store.steampowered.com/app/2471100/?cc=us&l=english", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["many interlocking systems with steady new unlocks", "no ads and fair monetization", "rewards planning and optimization"],
+        "complaints": ["mobile UI rework to portrait was widely disliked in App Store reviews", "easy to miss that modules must be checked to take effect", "crash on loading (single report)"]
+      },
+      "price_model": "free to play with in-app purchases, no ads",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.jdogcorp.unnamedspaceidle&hl=en&gl=US",
+        "https://itunes.apple.com/lookup?id=6483933995&country=us",
+        "https://itunes.apple.com/us/rss/customerreviews/id=6483933995/sortby=mostrecent/json",
+        "https://store.steampowered.com/app/2471100/?cc=us&l=english",
+        "https://store.steampowered.com/api/appdetails?appids=2471100&cc=us&l=english"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "向僵尸开炮 (Shoot Zombies)",
+      "platforms": ["Android", "iOS"],
+      "release_date": "2024-01-18",
+      "genre": ["tower defense", "roguelite shooter", "mass wave clearing"],
+      "core_mechanics": ["defend a line against zombie hordes", "random in-run skill combinations", "gun progression and collection", "mercenaries and combat cores", "multiplayer and season content"],
+      "store_short_copy_summary": "Hold the line against zombie tides; one blast levels a whole crowd, with wide freedom to develop your guns and random skills each run.",
+      "marketing_angles": ["power_fantasy", "satisfaction", "customization"],
+      "observed_metrics": [
+        {"metric": "taptap_cn_downloads", "value": "100万", "source_url": "https://www.taptap.cn/app/583688", "observed_at": "2026-12-28"},
+        {"metric": "taptap_cn_followers", "value": "72万", "source_url": "https://www.taptap.cn/app/583688", "observed_at": "2026-12-28"},
+        {"metric": "taptap_cn_rating_of_10", "value": 6.9, "source_url": "https://www.taptap.cn/app/583688", "observed_at": "2026-12-28"},
+        {"metric": "taptap_cn_review_count", "value": 3207, "source_url": "https://www.taptap.cn/app/583688", "observed_at": "2026-12-28"},
+        {"metric": "app_store_cn_rating", "value": 4.51, "source_url": "https://itunes.apple.com/lookup?id=6474293468&country=cn", "observed_at": "2026-12-28"},
+        {"metric": "app_store_cn_rating_count", "value": 674880, "source_url": "https://itunes.apple.com/lookup?id=6474293468&country=cn", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["stress-relieving crowd clearing, especially once gun and skill buffs stack", "good time killer"],
+        "complaints": ["heavy, long or unskippable ads that sometimes withhold rewards", "acquisition ads promising ad-free play and free pulls that players say were false", "gacha and luck dependence", "late-game difficulty walls and monetization pressure", "purchased items not delivered (single report)"]
+      },
+      "price_model": "free to play; user reviews report ads, paid top-ups and gacha",
+      "source_urls": [
+        "https://www.taptap.cn/app/583688",
+        "https://www.taptap.cn/app/583688/review",
+        "https://itunes.apple.com/lookup?id=6474293468&country=cn",
+        "https://itunes.apple.com/cn/rss/customerreviews/id=6474293468/sortby=mostrecent/json"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "Weapon Master: Backpack Battle (백팩러 키우기)",
+      "platforms": ["Android", "iOS", "Windows"],
+      "release_date": "2024-06-17",
+      "genre": ["backpack management", "merge", "tower defense", "roguelite"],
+      "core_mechanics": ["arrange weapons in a limited grid", "merge and craft weapons", "weapons trigger automatically in combat", "in-run skill selection", "clear enemy waves stage by stage"],
+      "store_short_copy_summary": "Play a weapon-forging apprentice who packs, fuses and arranges weapons in a small bag while combat runs on its own.",
+      "marketing_angles": ["customization", "satisfaction", "challenge"],
+      "observed_metrics": [
+        {"metric": "google_play_installs_bucket", "value": "100K+", "source_url": "https://play.google.com/store/apps/details?id=com.game.android.weaponmaster&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_rating", "value": 4.0, "source_url": "https://play.google.com/store/apps/details?id=com.game.android.weaponmaster&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "google_play_review_count", "value": "8.35K", "source_url": "https://play.google.com/store/apps/details?id=com.game.android.weaponmaster&hl=en&gl=US", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating", "value": 4.65, "source_url": "https://itunes.apple.com/lookup?id=6502547569&country=us", "observed_at": "2026-12-28"},
+        {"metric": "app_store_us_rating_count", "value": 2024, "source_url": "https://itunes.apple.com/lookup?id=6502547569&country=us", "observed_at": "2026-12-28"},
+        {"metric": "app_store_kr_rating", "value": 4.45, "source_url": "https://itunes.apple.com/lookup?id=6502547569&country=kr", "observed_at": "2026-12-28"},
+        {"metric": "app_store_kr_rating_count", "value": 895, "source_url": "https://itunes.apple.com/lookup?id=6502547569&country=kr", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["arranging weapons is a fun strategic puzzle", "merge plus combat combination", "reward ads are optional for some players"],
+        "complaints": ["progress needs frequent ad watching, including for extra bag slots", "expensive ad removal that some say disappeared (US and KR)", "account or progress resets", "payment errors (KR)", "advertising that exaggerates the game (KR)", "gets repetitive"]
+      },
+      "price_model": "free to play with ads and in-app purchases (includes random items)",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.game.android.weaponmaster&hl=en&gl=US",
+        "https://itunes.apple.com/lookup?id=6502547569&country=us",
+        "https://itunes.apple.com/lookup?id=6502547569&country=kr",
+        "https://itunes.apple.com/us/rss/customerreviews/id=6502547569/sortby=mostrecent/json",
+        "https://itunes.apple.com/kr/rss/customerreviews/id=6502547569/sortby=mostrecent/json"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "Gundrobe: an Incremental Gun Builder",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "release_date": "2026-09-30",
+      "genre": ["incremental", "modular gun builder", "boss fights", "bullet hell"],
+      "core_mechanics": ["combine barrels, magazines, receivers and other parts", "parts change damage, fire rate and bullet count", "tech tree unlocks", "8 bosses", "prestige resets"],
+      "store_short_copy_summary": "Assemble a gun part by part and grow it through prestige into an absurd weapon that fires thousands of bullets.",
+      "marketing_angles": ["customization", "transformation", "power_fantasy", "humor"],
+      "observed_metrics": [
+        {"metric": "steam_reviews_positive", "value": "83% of 12", "source_url": "https://store.steampowered.com/app/5213660/?cc=us&l=english", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["relaxing with varied ways to play", "good pacing and visual detail such as reload animation"],
+        "complaints": ["short (one reviewer finished in under 2 hours)", "one strategy or some parts clearly dominate", "becomes repetitive", "tutorial soft lock (single report)"]
+      },
+      "price_model": "paid; US list price $3.99, shown at $2.59 on sale",
+      "source_urls": [
+        "https://store.steampowered.com/app/5213660/?cc=us&l=english",
+        "https://store.steampowered.com/api/appdetails?appids=5213660&cc=us&l=english",
+        "https://steamcommunity.com/app/5213660/reviews/?browsefilter=toprated&l=english"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "BEAM Inc.",
+      "platforms": ["Windows"],
+      "release_date": "2026-10-27",
+      "genre": ["active incremental", "beam shooter"],
+      "core_mechanics": ["destroy geometric specimens with beams", "node-tree research upgrades", "beams gain piercing, reflection and splitting"],
+      "store_short_copy_summary": "A short, active incremental in a clean lab where you eliminate strange specimens with beams that keep gaining new properties.",
+      "marketing_angles": ["transformation", "satisfaction", "mystery"],
+      "observed_metrics": [],
+      "review_themes": {
+        "praise": ["fun and engrossing", "worth the price", "enjoyable shooting feel"],
+        "complaints": ["drags a little later on"]
+      },
+      "price_model": "paid; US list price $6.99, shown at $4.89 on sale",
+      "source_urls": [
+        "https://store.steampowered.com/app/5048900/?cc=us&l=english",
+        "https://store.steampowered.com/api/appdetails?appids=5048900&cc=us&l=english",
+        "https://steamcommunity.com/app/5048900/reviews/?browsefilter=toprated&l=english"
+      ],
+      "verification_status": "partial"
+    },
+    {
+      "name": "放置光学 (Idle Optics, listed as 放置光学测试)",
+      "platforms": ["Android", "iOS"],
+      "release_date": "2024-10-25",
+      "genre": ["idle", "merge", "optics puzzle"],
+      "core_mechanics": ["a light source fires on a timer", "place lenses, prisms and other optical items that change the light's value and direction", "buy and merge items into higher tiers", "light reaching the edge converts to coins"],
+      "store_short_copy_summary": "An idle puzzle that mixes 2048-style merging with optics: arrange items so light gains value on its way to the edge, then upgrade the source.",
+      "marketing_angles": ["discovery", "customization"],
+      "observed_metrics": [
+        {"metric": "taptap_cn_rating_of_10", "value": 8.1, "source_url": "https://www.taptap.cn/app/723899", "observed_at": "2026-12-28"},
+        {"metric": "taptap_cn_review_count", "value": 220, "source_url": "https://www.taptap.cn/app/723899", "observed_at": "2026-12-28"},
+        {"metric": "taptap_cn_followers", "value": "5.2万", "source_url": "https://www.taptap.cn/app/723899", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {
+        "praise": ["layout optimization with large multipliers is satisfying", "interesting toy-like concept"],
+        "complaints": ["slow and expensive early progress", "auto-merge can reduce value or is too limited", "limited replay value once one layout solves most levels", "save and offline-income problems", "ad-gated boosts"]
+      },
+      "price_model": "user reviews mention ad-gated boosts; other monetization not verified",
+      "source_urls": [
+        "https://www.taptap.cn/app/723899",
+        "https://www.taptap.cn/app/723899/review"
+      ],
+      "verification_status": "observed"
+    },
+    {
+      "name": "래피드파이어 - 방치형 디펜스 (RAPIDFIRE)",
+      "platforms": ["Android"],
+      "release_date": "2019-12-28",
+      "genre": ["idle", "defense", "gun collection"],
+      "core_mechanics": ["collect about 50 graded guns", "decorate and strengthen guns with about 90 attachments", "automatic defense with tap to attack faster", "raid content"],
+      "store_short_copy_summary": "A solo-developed Korean idle defense game about collecting guns, fitting them with attachments and raiding for rewards.",
+      "marketing_angles": ["customization", "power_fantasy"],
+      "observed_metrics": [
+        {"metric": "taptap_global_downloads", "value": 11, "source_url": "https://www.taptap.io/app/181555", "observed_at": "2026-12-28"},
+        {"metric": "taptap_global_followers", "value": 24, "source_url": "https://www.taptap.io/app/181555", "observed_at": "2026-12-28"}
+      ],
+      "review_themes": {"praise": [], "complaints": []},
+      "price_model": "listed as free on TapTap",
+      "source_urls": ["https://www.taptap.io/app/181555"],
+      "verification_status": "partial"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Inference: room for a mobile idle game that combines a laser as the core weapon, physical part assembly, a visibly changing beam and automated wave clearing.",
+      "evidence": "Each sampled title covers only part of this. BEAM Inc. evolves beams through a node tree on PC; Gundrobe assembles parts but for bullets on PC; 放置光学 places optical parts with no combat; Weapon Master arranges weapons in a grid. A mobile laser title found, Idle Laser Miner, is about mining and shows a 10+ installs bucket (https://play.google.com/store/apps/details?id=com.datcuriousdog.idlelaserminer&hl=en&gl=US). Based on a limited search, so absence is not proven.",
+      "confidence": "medium"
+    },
+    {
+      "gap": "Inference: 'watch your weapon physically transform' can be a lead creative hook, since the larger titles sell upgrades and systems more than the look of the weapon.",
+      "evidence": "Store copy of The Tower mentions the tower evolving but centers on upgrades; Unnamed Space Idle centers on systems. Gundrobe's copy does promise visible weapon growth. Screenshots and trailers were not examined.",
+      "confidence": "low"
+    },
+    {
+      "gap": "Inference: fair and reliable ad and purchase handling is a differentiator.",
+      "evidence": "Recent reviews of The Tower (US and KR), Weapon Master (US and KR), 向僵尸开炮 and 放置光学 complain about unclosable, excessive or progress-gating ads; Unnamed Space Idle reviewers praise the absence of ads.",
+      "confidence": "medium"
+    },
+    {
+      "gap": "Inference: ads that show the real laser assembly loop can reduce trust problems, especially in China and Korea.",
+      "evidence": "Reviews of 向僵尸开炮 (CN) and Weapon Master (KR) say the ads that brought them in misrepresented the game or its rewards.",
+      "confidence": "medium"
+    },
+    {
+      "gap": "Inference: each part's effect should be readable on the beam itself and in plain numbers.",
+      "evidence": "Unnamed Space Idle review: modules do nothing until checked. Neon Core (https://play.google.com/store/apps/details?id=com.neoncore.libertypixel&hl=en&gl=US) review: equipment bonus stats are confusing. 放置光学 reviews: auto-merge can lose value.",
+      "confidence": "medium"
+    },
+    {
+      "gap": "Inference: part balance needs several viable builds to keep assembly interesting after the first hours.",
+      "evidence": "Gundrobe reviews report one dominant build and repetition; a 放置光学 review says most later levels reuse one solution. Both samples are small.",
+      "confidence": "medium"
+    },
+    {
+      "gap": "Inference: a faster early power curve plus dependable cloud save addresses recurring frustrations.",
+      "evidence": "Slow early progress is reported for The Tower and 放置光学; lost or reset progress for The Tower, Weapon Master and 放置光学; RAPIDFIRE's store copy states it keeps no server save.",
+      "confidence": "medium"
+    }
+  ],
+  "keywords": {
+    "en": ["idle laser", "incremental laser game", "laser defense", "modular weapon builder", "build your weapon idle", "idle tower defense", "beam upgrade", "wave clear idle", "gun builder incremental", "auto battle weapon merge"],
+    "ko": ["레이저 방치형", "방치형 디펜스", "무기 조립 게임", "총키우기", "무기 키우기", "타워 디펜스 방치", "합성 디펜스", "무기 강화 방치형", "몰이사냥", "부착물 커스터마이징"],
+    "zh-CN": ["激光放置", "放置塔防", "增量游戏", "武器改装", "模块化武器", "割草", "一炮倒一片", "合成塔防", "光学放置", "清怪解压"]
+  },
+  "blocked": [
+    {"what": "Google Play pages through the web-fetch tool", "why": "Content was truncated and unreadable; the same public pages were read with a plain HTTP GET instead."},
+    {"what": "Google Play listing for RAPIDFIRE (com.Ring99.rapidfire)", "why": "Returned HTTP 404 for both US and KR storefront requests; TapTap global page used instead."},
+    {"what": "Steam appreviews JSON endpoint", "why": "Redirected to the Steam store homepage; not pursued. Store pages and community review pages used instead."},
+    {"what": "Full review sets", "why": "Only the reviews visible on the first page or recent-review feed were sampled; themes are not statistically representative."},
+    {"what": "Download and revenue figures", "why": "Not published on the pages read beyond install buckets and TapTap counters; nothing was estimated."},
+    {"what": "Screenshots, trailers and ad creatives", "why": "Images and video were not downloaded or examined, so visual-evolution comparisons rest on store text and reviews."}
+  ]
+}

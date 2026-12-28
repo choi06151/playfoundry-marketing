@@ -1,0 +1,145 @@
+{
+ "timeline_id": "short_build",
+ "objective": "message test: keep growing one laser",
+ "platform": "youtube_shorts",
+ "resolution": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "disclaimer_id": "disclaimer",
+ "shots": [
+  {
+   "type": "clip",
+   "duration": 3,
+   "clip_query": {
+    "tags_any": [
+     "colorful",
+     "bright"
+    ],
+    "phase": "late"
+   },
+   "purpose": "hook",
+   "caption_id": "hook_build",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "events_any": [
+     "buy_power",
+     "buy_core",
+     "buy_rate"
+    ],
+    "phase": "mid"
+   },
+   "purpose": "build",
+   "caption_id": "shot_upgrade",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "duration": 4,
+   "clip_query": {
+    "phase": "late"
+   },
+   "purpose": "growth",
+   "caption_id": "hook_growth",
+   "layout": [
+    {
+     "src": [
+      0,
+      0,
+      0.66,
+      0.86
+     ],
+     "dst": [
+      0,
+      0.17,
+      1,
+      0.47
+     ]
+    },
+    {
+     "src": [
+      0.6875,
+      0,
+      0.3125,
+      0.82
+     ],
+     "dst": [
+      0.13,
+      0.65,
+      0.74,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "duration": 2,
+   "tagline_id": "end_card",
+   "fade_in": true
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+  "manifest_version": "1.0.0",
+  "studio_id": "marketing-studio",
+  "name": "AI Game Marketing Studio",
+  "version": "0.1.0",
+  "description": "Truthful game marketing production: strategy documents, checked multilingual store copy, gameplay capture, highlight detection and platform checks.",
+  "development_status": "development",
+  "protocols": [
+    "cli"
+  ],
+  "supported_schema_versions": {
+    "job_request": "^1",
+    "job_result": "^1",
+    "qa_report": "^1"
+  },
+  "launch": {
+    "adapter": "cli",
+    "executables": {
+      "python": ".venv/Scripts/python.exe"
+    }
+  },
+  "required_permissions": [
+    "read_only",
+    "workspace_write"
+  ],
+  "health_check": {
+    "type": "command",
+    "command": [
+      "{exe.python}",
+      "-X",
+      "utf8",
+      "-m",
+      "marketingstudio.corejob",
+      "health"
+    ],
+    "paths": [
+      "marketingstudio/corejob.py",
+      "marketingstudio/data/platform_specs.json"
+    ],
+    "timeout_seconds": 60
+  },
+  "capabilities": [
+    {
+      "id": "marketing.create_strategy",
+      "name": "마케팅 전략 작성",
+      "description": "Lay out a marketing strategy from a verified specification and written judgements: positioning gate, personas, marketability, campaign calendar. Does not collect market data.",
+      "version": "0.1.0",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "spec",
+          "strategy_input"
+        ],
+        "properties": {
+          "spec": {
+            "type": "object"
+          },
+          "strategy_input": {
+            "type": "object"
+          },
+          "competitors": {
+            "type": "object"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "recommended",
+          "rejected"
+        ],
+        "properties": {
+          "recommended": {
+            "type": "string"
+          },
+          "rejected": {
+            "type": "array"
+          }
+        }
+      },
+      "produces": [
+        "marketing-studio.strategy",
+        "marketing-studio.audience_profile",
+        "marketing-studio.campaign_plan"
+      ],
+      "side_effects": "workspace_write",
+      "approval_policy": "never",
+      "timeout_seconds": 600,
+      "retry": {
+        "safety": "safe",
+        "max_attempts": 2
+      },
+      "deterministic": false,
+      "tags": [
+        "marketing",
+        "strategy",
+        "전략"
+      ],
+      "execution": {
+        "command": [
+          "{exe.python}",
+          "-X",
+          "utf8",
+          "-m",
+          "marketingstudio.corejob",
+          "run",
+          "--request",
+          "{input_file}",
+          "--result",
+          "{result_file}"
+        ],
+        "result": "file",
+        "shape": "job_result"
+      }
+    },
+    {
+      "id": "marketing.render_store_pages",
+      "name": "스토어 문구 검증과 페이지 생성",
+      "description": "Check a multilingual copy deck against the game's verified features and length limits, then write store pages. Does not write or translate copy, and submits nothing.",
+      "version": "0.1.0",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "spec",
+          "copy_deck"
+        ],
+        "properties": {
+          "spec": {
+            "type": "object"
+          },
+          "copy_deck": {
+            "type": "object"
+          },
+          "glossary": {
+            "type": "object"
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "platforms": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "steam",
+                "google_play",
+                "app_store",
+                "social"
+              ]
+            }
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "pages",
+          "verdict",
+          "blocked_or_failed"
+        ],
+        "properties": {
+          "pages": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "verdict": {
+            "type": "string"
+          },
+          "blocked_or_failed": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "produces": [
+        "marketing-studio.store_description",
+        "marketing-studio.copy_report"
+      ],
+      "side_effects": "workspace_write",
+      "approval_policy": "never",
+      "timeout_seconds": 600,
+      "retry": {
+        "safety": "safe",
+        "max_attempts": 2
+      },
+      "deterministic": false,
+      "tags": [
+        "marketing",
+        "store",
+        "copy",
+        "localization",
+        "스토어"
+      ],
+      "execution": {
+        "command": [
+          "{exe.python}",
+          "-X",
+          "utf8",
+          "-m",
+          "marketingstudio.corejob",
+          "run",
+          "--request",
+          "{input_file}",
+          "--result",
+          "{result_file}"
+        ],
+        "result": "file",
+        "shape": "job_result"
+      }
+    },
+    {
+      "id": "marketing.detect_highlights",
+      "name": "게임플레이 하이라이트 탐지",
+      "description": "Rank windows of a gameplay video by motion, colour, screen change, sound and logged events. Ranking within one video only; no view or click prediction.",
+      "version": "0.1.0",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "t",
+                "label"
+              ]
+            }
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "clip_seconds": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 60
+          },
+          "play_area": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "clips"
+        ],
+        "properties": {
+          "clips": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "produces": [
+        "marketing-studio.highlight_library"
+      ],
+      "side_effects": "read_only",
+      "approval_policy": "never",
+      "timeout_seconds": 600,
+      "retry": {
+        "safety": "safe",
+        "max_attempts": 2
+      },
+      "deterministic": true,
+      "tags": [
+        "marketing",
+        "video",
+        "highlight",
+        "하이라이트"
+      ],
+      "execution": {
+        "command": [
+          "{exe.python}",
+          "-X",
+          "utf8",
+          "-m",
+          "marketingstudio.corejob",
+          "run",
+          "--request",
+          "{input_file}",
+          "--result",
+          "{result_file}"
+        ],
+        "result": "file",
+        "shape": "job_result"
+      },
+      "input_artifacts": [
+        {
+          "role": "video",
+          "description": "Gameplay recording."
+        }
+      ]
+    },
+    {
+      "id": "marketing.validate_asset",
+      "name": "플랫폼 규격 검사",
+      "description": "Check an image or video file against one platform specification (size, format, file size, duration). Does not judge appearance.",
+      "version": "0.1.0",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "spec_id"
+        ],
+        "properties": {
+          "spec_id": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "verdict",
+          "state"
+        ],
+        "properties": {
+          "verdict": {
+            "enum": [
+              "PASS",
+              "WARNING",
+              "FAIL"
+            ]
+          },
+          "state": {
+            "type": "string"
+          }
+        }
+      },
+      "produces": [
+        "qa_report"
+      ],
+      "side_effects": "read_only",
+      "approval_policy": "never",
+      "timeout_seconds": 600,
+      "retry": {
+        "safety": "safe",
+        "max_attempts": 2
+      },
+      "deterministic": true,
+      "tags": [
+        "marketing",
+        "qa",
+        "platform",
+        "검사"
+      ],
+      "execution": {
+        "command": [
+          "{exe.python}",
+          "-X",
+          "utf8",
+          "-m",
+          "marketingstudio.corejob",
+          "run",
+          "--request",
+          "{input_file}",
+          "--result",
+          "{result_file}"
+        ],
+        "result": "file",
+        "shape": "job_result"
+      },
+      "input_artifacts": [
+        {
+          "role": "asset",
+          "description": "The file to check."
+        }
+      ]
+    },
+    {
+      "id": "marketing.capture_gameplay",
+      "name": "웹 빌드 게임플레이 촬영",
+      "description": "Record a web build in a headless browser with scripted mouse input. Web builds only; no native exe, Unity editor or Unreal capture, and no game audio.",
+      "version": "0.1.0",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scenario"
+        ],
+        "properties": {
+          "scenario": {
+            "type": "object",
+            "required": [
+              "capture_id",
+              "project_id",
+              "web_build",
+              "duration_seconds"
+            ]
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "seconds",
+          "inputs"
+        ],
+        "properties": {
+          "seconds": {
+            "type": "number"
+          },
+          "inputs": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "produces": [
+        "marketing-studio.gameplay_recording",
+        "marketing-studio.capture_log"
+      ],
+      "side_effects": "workspace_write",
+      "approval_policy": "never",
+      "timeout_seconds": 1800,
+      "retry": {
+        "safety": "safe",
+        "max_attempts": 2
+      },
+      "deterministic": false,
+      "tags": [
+        "marketing",
+        "capture",
+        "video",
+        "촬영"
+      ],
+      "execution": {
+        "command": [
+          "{exe.python}",
+          "-X",
+          "utf8",
+          "-m",
+          "marketingstudio.corejob",
+          "run",
+          "--request",
+          "{input_file}",
+          "--result",
+          "{result_file}"
+        ],
+        "result": "file",
+        "shape": "job_result"
+      }
+    },
+    {
+      "id": "marketing.publish",
+      "name": "외부 게시",
+      "description": "Publish to a store or social platform.",
+      "version": "0.1.0",
+      "implementation_status": "pending",
+      "status_reason": "Not implemented: no platform accounts or publishing permissions are connected.",
+      "input_schema": {
+        "type": "object"
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "produces": [],
+      "side_effects": "external_or_destructive",
+      "approval_policy": "always",
+      "retry": {
+        "safety": "unsafe",
+        "max_attempts": 1
+      }
+    },
+    {
+      "id": "marketing.run_ads",
+      "name": "광고 집행",
+      "description": "Run paid advertising.",
+      "version": "0.1.0",
+      "implementation_status": "pending",
+      "status_reason": "Not implemented: no ad account; spending money needs the user.",
+      "input_schema": {
+        "type": "object"
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "produces": [],
+      "side_effects": "external_or_destructive",
+      "approval_policy": "always",
+      "retry": {
+        "safety": "unsafe",
+        "max_attempts": 1
+      }
+    }
+  ]
+}

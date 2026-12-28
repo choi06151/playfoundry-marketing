@@ -1,0 +1,253 @@
+{
+ "project_id": "modular_laser_idle",
+ "game_title": "Incremental Laser",
+ "title_status": "working",
+ "developer": "unknown",
+ "genre": [
+  "incremental",
+  "idle",
+  "weapon_parts"
+ ],
+ "platforms": [
+  "android",
+  "ios"
+ ],
+ "available_builds": [
+  {
+   "platform": "web",
+   "kind": "webgl",
+   "path": "C:/PlayFoundry/게임 개발 파이프라인/Output/kit_incremental/webgl"
+  }
+ ],
+ "build_stage": "prototype",
+ "target_markets": [
+  "US",
+  "CN",
+  "KR"
+ ],
+ "languages_in_game": [
+  "en"
+ ],
+ "price_model": null,
+ "release_date": null,
+ "features": [
+  {
+   "id": "auto_fire",
+   "feature": "The laser fires pulses at the current enemy automatically",
+   "player_value": "Your laser keeps fighting without input",
+   "status": "verified",
+   "evidence": "Projects/kit_incremental/Assets/Game/Scripts/IncrementalSession.cs (Tick, Pulse); capture laser_progression_001"
+  },
+  {
+   "id": "tap_income",
+   "feature": "Tapping the screen earns money",
+   "player_value": "Tap to speed up your first upgrades",
+   "status": "verified",
+   "evidence": "IncrementalHud.cs (Tap button); capture laser_progression_001"
+  },
+  {
+   "id": "upgrades",
+   "feature": "6 upgrade tracks: Laser Power, Pulse Rate, Focus Lens, Core Overdrive, Salvage Drone, Tap Value",
+   "player_value": "Choose what grows next: damage, fire rate, critical hits or income",
+   "status": "verified",
+   "evidence": "Assets/Game/Data/growth.json; capture laser_progression_001"
+  },
+  {
+   "id": "drone_income",
+   "feature": "Salvage Drone adds income over time",
+   "player_value": "Money keeps coming in while you decide",
+   "status": "verified",
+   "evidence": "growth.json (drone); HUD shows +N/s in the capture"
+  },
+  {
+   "id": "parts",
+   "feature": "Bosses can drop lenses and coils; one Mount part button puts the first spare that fits into an empty socket (Red Lens: more damage, Split Lens: one more beam, Fast Coil: faster fire)",
+   "player_value": "Mounted drops make the laser stronger",
+   "status": "verified",
+   "evidence": "IncrementalSession.cs MountFirstFitting; IncrementalHud.cs (Mount part); parts.json. Read from source: no capture shows a mounted part"
+  },
+  {
+   "id": "synergy",
+   "feature": "Mounting 2 Red Lenses (the fire parts) activates the Inferno synergy, which multiplies damage",
+   "player_value": "A second Red Lens adds a bonus",
+   "status": "verified",
+   "evidence": "parts.json (synergies). A Split Lens mounted first can occupy the socket, and parts cannot be removed"
+  },
+  {
+   "id": "wider_beam",
+   "feature": "Split Lens adds a beam, drawn as a wider laser",
+   "player_value": "The beam gets thicker",
+   "status": "verified",
+   "evidence": "IncrementalView.cs (beam.widthMultiplier)"
+  },
+  {
+   "id": "boss",
+   "feature": "Every 10th stage is a boss with a 30 second limit",
+   "player_value": "Beat the boss before time runs out",
+   "status": "verified",
+   "evidence": "growth.json (stages.boss_every, boss_time_limit_s)"
+  },
+  {
+   "id": "boss_drops",
+   "feature": "Bosses can drop laser parts",
+   "player_value": "A boss win can give you a new part",
+   "status": "verified",
+   "evidence": "IncrementalSession.cs (LootTable); parts.json (boss_drops)"
+  },
+  {
+   "id": "crit",
+   "feature": "Critical hits, raised by the Focus Lens upgrade",
+   "player_value": "Lucky pulses hit harder",
+   "status": "verified",
+   "evidence": "growth.json (crit_chance, crit_mult)"
+  },
+  {
+   "id": "prestige",
+   "feature": "Prestige restarts stages and upgrades for a permanent power bonus; mounted parts are kept",
+   "player_value": "Restart stronger",
+   "status": "verified",
+   "evidence": "IncrementalSession.cs (Prestige); growth.json (prestige)"
+  },
+  {
+   "id": "offline",
+   "feature": "Offline income at 50% for up to 8 hours",
+   "player_value": "Come back to money earned while away",
+   "status": "verified",
+   "evidence": "growth.json (offline); IncrementalSession.cs (OfflineReward)"
+  },
+  {
+   "id": "heavy_core",
+   "feature": "Heavy Core, a rare core with more sockets, drops from bosses",
+   "player_value": "A bigger core",
+   "status": "unverified",
+   "evidence": "parts.json lists it, but MountFirstFitting skips the already filled core slot, so a player cannot mount it"
+  },
+  {
+   "id": "weapon_evolution_art",
+   "feature": "The weapon changes its look as it evolves",
+   "player_value": "Watch your weapon transform",
+   "status": "planned"
+  }
+ ],
+ "not_in_game": [
+  {
+   "id": "enemy_waves",
+   "description": "there is one enemy on screen at a time, no waves or hordes",
+   "patterns": [
+    "\\bhordes?\\b",
+    "\\bswarms?\\b",
+    "\\bwaves?\\b",
+    "\\barmies\\b",
+    "몰려오",
+    "몰이사냥",
+    "적 떼",
+    "적 무리",
+    "대규모 적",
+    "수천",
+    "割草",
+    "敌潮",
+    "敵潮",
+    "海量敌",
+    "大量敵",
+    "敵の群れ",
+    "大群"
+   ]
+  },
+  {
+   "id": "multiplayer",
+   "description": "single player only",
+   "patterns": [
+    "\\bmulti[- ]?player\\b",
+    "\\bco-?op\\b",
+    "\\bpvp\\b",
+    "멀티플레이",
+    "협동 플레이",
+    "联机",
+    "聯機",
+    "多人",
+    "マルチプレイ",
+    "協力プレイ"
+   ]
+  },
+  {
+   "id": "characters",
+   "description": "there are no characters or heroes",
+   "patterns": [
+    "\\bheroe?s?\\b",
+    "\\bcharacters?\\b",
+    "캐릭터",
+    "영웅",
+    "角色",
+    "英雄",
+    "キャラクター"
+   ]
+  },
+  {
+   "id": "3d",
+   "description": "the game is 2D",
+   "patterns": [
+    "\\b3d\\b",
+    "3D"
+   ]
+  },
+  {
+   "id": "part_choice",
+   "description": "the player cannot choose, swap or remove parts; one button mounts the first part that fits",
+   "patterns": [
+    "\\bpick (your|the) parts\\b",
+    "\\b(choose|pick|select|swap)\\b[^.!?,;\\n]{0,30}\\b(parts?|lens(es)?|coils?|core)\\b",
+    "\\byour build\\b",
+    "\\bbuild your\\b",
+    "\\byour parts\\b",
+    "부품[을를]? ?(골라|고르|선택)",
+    "(렌즈|코일)[을를]? ?(골라|고르|선택)",
+    "조합은 내 마음",
+    "빔은 당신 마음",
+    "[选選][择擇][^。！？\\n]{0,8}(部件|零件|透镜|透鏡)",
+    "配装",
+    "配裝",
+    "你的光束(你)?[做作]主",
+    "パーツを(選|えら)",
+    "組み方は自由",
+    "ビームは自分で決める"
+   ]
+  },
+  {
+   "id": "heavy_core_mount",
+   "description": "Heavy Core cannot be mounted, so it is not something to advertise",
+   "patterns": [
+    "\\bheavy core\\b",
+    "헤비 코어",
+    "重型核心",
+    "ヘビーコア"
+   ]
+  }
+ ],
+ "brand": {
+  "visual_style": "flat_scifi",
+  "tone": "calm_and_satisfying"
+ },
+ "campaign_goals": [
+  "validate_message_with_testers",
+  "collect_feedback_before_store_page"
+ ],
+ "deliverables": [
+  "key_art",
+  "thumbnail",
+  "app_icon",
+  "store_screenshots",
+  "trailer",
+  "short_form_videos",
+  "localized_description"
+ ],
+ "constraints": {
+  "use_verified_gameplay": true,
+  "require_publish_approval": true,
+  "ad_budget_usd": 0
+ },
+ "extensions": {
+  "marketing-studio": {
+   "source_note": "Features read from the Development Studio starter-kit project kit_incremental on 2026-12-28. It is a prototype with placeholder visuals, not a released game."
+  }
+ }
+}
